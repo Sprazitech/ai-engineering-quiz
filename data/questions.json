@@ -1,0 +1,2942 @@
+[
+  {
+    "id": "1-1",
+    "category": "Artificial Intelligence (AI)",
+    "number": 1,
+    "question": "What best describes Artificial Intelligence (AI)?",
+    "options": [
+      "The process of storing large amounts of data in databases.",
+      "The ability of machines to perform tasks that typically require human intelligence.",
+      "A programming language used to build websites.",
+      "A technique used exclusively for automating mathematical calculations."
+    ],
+    "answer": 1,
+    "explanation": "AI involves developing computer systems capable of performing tasks such as learning, reasoning, understanding language, recognizing images, and making decisions. It goes beyond ordinary data storage or calculations."
+  },
+  {
+    "id": "1-2",
+    "category": "Artificial Intelligence (AI)",
+    "number": 2,
+    "question": "Which of the following best describes the difference between AI and Machine Learning?",
+    "options": [
+      "AI and ML are completely unrelated technologies.",
+      "Machine Learning is a subset of Artificial Intelligence.",
+      "AI is a subset of Machine Learning.",
+      "Machine Learning only works with images."
+    ],
+    "answer": 1,
+    "explanation": "AI is the broader field of creating intelligent systems. Machine Learning is one approach within AI that allows systems to learn patterns from data rather than relying entirely on explicitly written rules."
+  },
+  {
+    "id": "1-3",
+    "category": "Artificial Intelligence (AI)",
+    "number": 3,
+    "question": "Which of the following is an example of Narrow AI?",
+    "options": [
+      "A machine that possesses human-level intelligence across every domain.",
+      "A computer that understands everything a human understands.",
+      "A recommendation system that suggests movies based on user preferences.",
+      "A machine that can independently learn every possible skill."
+    ],
+    "answer": 2,
+    "explanation": "Narrow AI is designed to perform specific tasks. Netflix-style recommendations, facial recognition, spam detection, and voice assistants are examples. They do not possess general human intelligence."
+  },
+  {
+    "id": "1-4",
+    "category": "Artificial Intelligence (AI)",
+    "number": 4,
+    "question": "What is Generative AI primarily designed to do?",
+    "options": [
+      "Only classify existing datasets.",
+      "Generate new content based on patterns learned from training data.",
+      "Store information in relational databases.",
+      "Replace all traditional programming languages."
+    ],
+    "answer": 1,
+    "explanation": "Generative AI creates new content, including text, images, audio, video, and code. Large Language Models such as GPT generate text by predicting subsequent tokens based on context."
+  },
+  {
+    "id": "1-5",
+    "category": "Artificial Intelligence (AI)",
+    "number": 5,
+    "question": "Which of these is an example of Natural Language Processing (NLP)?",
+    "options": [
+      "Detecting objects in an image.",
+      "Understanding and translating human language.",
+      "Calculating the temperature of a CPU.",
+      "Managing network traffic."
+    ],
+    "answer": 1,
+    "explanation": "NLP is a branch of AI concerned with processing and understanding human language. Applications include translation, sentiment analysis, text summarization, chatbots, and question answering."
+  },
+  {
+    "id": "1-6",
+    "category": "Artificial Intelligence (AI)",
+    "number": 6,
+    "question": "What is Computer Vision?",
+    "options": [
+      "A technology that enables machines to interpret and understand visual information.",
+      "A programming technique for creating computer monitors.",
+      "A database management system.",
+      "A method of optimizing network bandwidth."
+    ],
+    "answer": 0,
+    "explanation": "Computer Vision enables machines to interpret images and videos. Examples include facial recognition, medical image analysis, object detection, and self-driving car perception."
+  },
+  {
+    "id": "1-7",
+    "category": "Artificial Intelligence (AI)",
+    "number": 7,
+    "question": "What is the primary purpose of a neural network?",
+    "options": [
+      "To organize files into folders.",
+      "To learn complex patterns and relationships from data.",
+      "To replace an operating system.",
+      "To create database tables automatically."
+    ],
+    "answer": 1,
+    "explanation": "Neural networks consist of interconnected computational units called neurons. They learn patterns by adjusting weights during training. They are widely used in image recognition, NLP, speech recognition, and generative AI."
+  },
+  {
+    "id": "1-8",
+    "category": "Artificial Intelligence (AI)",
+    "number": 8,
+    "question": "In AI, what does inference mean?",
+    "options": [
+      "Training a model from scratch.",
+      "Deleting a model's training dataset.",
+      "Using a trained model to generate predictions or outputs.",
+      "Writing the source code for a model."
+    ],
+    "answer": 2,
+    "explanation": "Training is when a model learns patterns from data. Inference is when the trained model is used to make predictions. For example, when you submit a question to an AI chatbot and receive a response, inference is taking place."
+  },
+  {
+    "id": "1-9",
+    "category": "Artificial Intelligence (AI)",
+    "number": 9,
+    "question": "Which of the following best describes Deep Learning?",
+    "options": [
+      "A subset of Machine Learning that uses neural networks with multiple layers.",
+      "A method of manually entering data into databases.",
+      "A technique used exclusively for sorting numbers.",
+      "A method of reducing the size of computer files."
+    ],
+    "answer": 0,
+    "explanation": "Deep Learning uses multi-layer neural networks to learn complex representations from data. It powers technologies such as modern speech recognition, image generation, and Large Language Models."
+  },
+  {
+    "id": "1-10",
+    "category": "Artificial Intelligence (AI)",
+    "number": 10,
+    "question": "What is the Turing Test designed to evaluate?",
+    "options": [
+      "A computer's processing speed.",
+      "A machine's ability to exhibit conversational behavior indistinguishable from a human in the test setting.",
+      "A model's ability to store unlimited information.",
+      "A computer's ability to execute Python programs."
+    ],
+    "answer": 1,
+    "explanation": "Proposed by Alan Turing, the Turing Test evaluates whether a machine can communicate in a way that makes a human evaluator unable to reliably distinguish it from a human. It is a historical test of machine intelligence, not a comprehensive measure of intelligence. Questions 11–20: AI Models, Reasoning and Generative AI"
+  },
+  {
+    "id": "1-11",
+    "category": "Artificial Intelligence (AI)",
+    "number": 11,
+    "question": "What is a Large Language Model (LLM)?",
+    "options": [
+      "A database containing millions of words.",
+      "An AI model trained on large amounts of text to understand and generate human-like language.",
+      "A programming language used for machine learning.",
+      "A tool exclusively used for image processing."
+    ],
+    "answer": 1,
+    "explanation": "LLMs learn statistical and contextual relationships between tokens from large datasets. They can perform tasks such as answering questions, summarizing documents, generating code, and translating languages."
+  },
+  {
+    "id": "1-12",
+    "category": "Artificial Intelligence (AI)",
+    "number": 12,
+    "question": "What is a token in the context of an LLM?",
+    "options": [
+      "A user's authentication password.",
+      "A unit of text processed by a language model.",
+      "A complete database record.",
+      "A Python function."
+    ],
+    "answer": 1,
+    "explanation": "Tokens are units of text that an LLM processes. A token may represent a complete word, part of a word, punctuation, or another text unit. API usage and context-window limits are commonly measured in tokens."
+  },
+  {
+    "id": "1-13",
+    "category": "Artificial Intelligence (AI)",
+    "number": 13,
+    "question": "What is a hallucination in Generative AI?",
+    "options": [
+      "When an AI model generates information that is incorrect or unsupported but presents it as factual.",
+      "When an AI model refuses to answer a question.",
+      "When a model takes too long to respond.",
+      "When an AI model is successfully trained."
+    ],
+    "answer": 0,
+    "explanation": "Hallucinations occur when an AI produces fabricated or inaccurate information. For example, an LLM might invent a research paper or provide a nonexistent API method. Techniques such as RAG, grounding, validation, and source citations can help reduce this problem."
+  },
+  {
+    "id": "1-14",
+    "category": "Artificial Intelligence (AI)",
+    "number": 14,
+    "question": "What is the primary purpose of a Transformer architecture?",
+    "options": [
+      "To manage operating system processes.",
+      "To process sequential information using mechanisms such as attention.",
+      "To replace all relational databases.",
+      "To compress images into smaller files."
+    ],
+    "answer": 1,
+    "explanation": "Transformers use attention mechanisms to model relationships between tokens. Unlike traditional recurrent neural networks, they can process token sequences in parallel during training. Transformers form the foundation of many modern LLMs."
+  },
+  {
+    "id": "1-15",
+    "category": "Artificial Intelligence (AI)",
+    "number": 15,
+    "question": "What does the attention mechanism in a Transformer do?",
+    "options": [
+      "Allows the model to focus on relevant parts of the input when processing information.",
+      "Increases the physical memory of a computer.",
+      "Automatically removes incorrect information from a dataset.",
+      "Converts Python code into machine language."
+    ],
+    "answer": 0,
+    "explanation": "Attention calculates how relevant different tokens are to one another. For example, in a long sentence, attention helps a model understand which earlier words are important when interpreting a particular word."
+  },
+  {
+    "id": "1-16",
+    "category": "Artificial Intelligence (AI)",
+    "number": 16,
+    "question": "What is the purpose of a system prompt in an LLM application?",
+    "options": [
+      "To configure the model's behavior, role, and instructions.",
+      "To permanently retrain the model.",
+      "To increase the model's hardware capacity.",
+      "To create a vector database."
+    ],
+    "answer": 0,
+    "explanation": "A system prompt provides high-level instructions that guide the model's behavior. For example, an AI customer-support assistant may be instructed to answer politely, use only approved company information, and avoid making unsupported promises."
+  },
+  {
+    "id": "1-17",
+    "category": "Artificial Intelligence (AI)",
+    "number": 17,
+    "question": "What is multimodal AI?",
+    "options": [
+      "AI that can process or generate multiple types of data, such as text, images, audio, and video.",
+      "AI that can only process numerical data.",
+      "AI that uses multiple databases.",
+      "AI that runs exclusively on multiple computers."
+    ],
+    "answer": 0,
+    "explanation": "Multimodal AI works across different data modalities. For example, a model might receive an image and a text question, interpret the image, and generate a textual response."
+  },
+  {
+    "id": "1-18",
+    "category": "Artificial Intelligence (AI)",
+    "number": 18,
+    "question": "What is the purpose of embeddings in AI?",
+    "options": [
+      "To convert data into numerical vector representations that capture semantic or other learned relationships.",
+      "To encrypt passwords.",
+      "To convert Python scripts into executable files.",
+      "To store images as ordinary text documents."
+    ],
+    "answer": 0,
+    "explanation": "Embeddings represent information such as text or images as numerical vectors. Similar meanings often produce vectors that are close together in the embedding space. They are particularly useful for semantic search, recommendation systems, and RAG pipelines."
+  },
+  {
+    "id": "1-19",
+    "category": "Artificial Intelligence (AI)",
+    "number": 19,
+    "question": "What does temperature control in an LLM generally influence?",
+    "options": [
+      "The physical temperature of the GPU.",
+      "The randomness or diversity of the model's generated responses.",
+      "The size of the training dataset.",
+      "The number of users accessing the model."
+    ],
+    "answer": 1,
+    "explanation": "Temperature influences how the model selects its next token. Lower values generally produce more predictable responses, while higher values generally increase diversity and randomness. Temperature does not guarantee factual accuracy."
+  },
+  {
+    "id": "1-20",
+    "category": "Artificial Intelligence (AI)",
+    "number": 20,
+    "question": "A company wants an AI system to answer questions using its internal company policies and documentation. Which approach is most suitable?",
+    "options": [
+      "Train a new LLM from scratch using all company documents.",
+      "Use a Retrieval-Augmented Generation (RAG) system.",
+      "Use a spreadsheet without an AI model.",
+      "Increase the temperature of an existing LLM."
+    ],
+    "answer": 1,
+    "explanation": "RAG retrieves relevant information from the company's documents and supplies it to an LLM as context. This is generally more practical and cost-effective than training a new foundation model. It also allows the knowledge base to be updated without retraining the LLM. Questions 21–30: Practical AI Engineering and Responsible AI"
+  },
+  {
+    "id": "1-21",
+    "category": "Artificial Intelligence (AI)",
+    "number": 21,
+    "question": "An AI chatbot frequently provides outdated answers about company products. What is the most appropriate solution?",
+    "options": [
+      "Increase the model's temperature.",
+      "Connect the chatbot to an updated knowledge base through RAG.",
+      "Increase the font size of the chatbot.",
+      "Remove the system prompt."
+    ],
+    "answer": 1,
+    "explanation": "RAG allows the chatbot to retrieve current product information from an external knowledge source before generating an answer. Updating the knowledge base can make new information available without retraining the underlying model."
+  },
+  {
+    "id": "1-22",
+    "category": "Artificial Intelligence (AI)",
+    "number": 22,
+    "question": "What is fine-tuning in AI?",
+    "options": [
+      "Adjusting a pretrained model's parameters through additional training on a task-specific dataset.",
+      "Changing the color of an AI interface.",
+      "Increasing the number of API requests.",
+      "Adding documents to a database without processing them."
+    ],
+    "answer": 0,
+    "explanation": "Fine-tuning involves further training an existing model on specialized data to adapt its behavior, style, or task performance. It differs from prompt engineering, which changes instructions without updating model weights."
+  },
+  {
+    "id": "1-23",
+    "category": "Artificial Intelligence (AI)",
+    "number": 23,
+    "question": "What is the difference between supervised and unsupervised learning?",
+    "options": [
+      "Supervised learning uses labeled data, while unsupervised learning works with unlabeled data to discover patterns.",
+      "Supervised learning requires no data.",
+      "Unsupervised learning always requires human-labeled answers.",
+      "Both approaches require identical training procedures."
+    ],
+    "answer": 0,
+    "explanation": "Supervised learning learns from examples containing inputs and known target outputs. Unsupervised learning identifies patterns or structures in data without predefined target labels. Classification is a supervised task, while clustering is commonly unsupervised."
+  },
+  {
+    "id": "1-24",
+    "category": "Artificial Intelligence (AI)",
+    "number": 24,
+    "question": "What is Reinforcement Learning?",
+    "options": [
+      "A learning approach where an agent learns through interactions with an environment and receives rewards or penalties.",
+      "A method of manually writing every possible decision.",
+      "A technique used only for storing documents.",
+      "A process of converting text into vectors."
+    ],
+    "answer": 0,
+    "explanation": "Reinforcement Learning involves an agent taking actions in an environment and receiving feedback. Over time, it learns a policy that aims to maximize cumulative reward. It is used in robotics, game-playing, and some AI optimization approaches."
+  },
+  {
+    "id": "1-25",
+    "category": "Artificial Intelligence (AI)",
+    "number": 25,
+    "question": "What is Explainable AI (XAI)?",
+    "options": [
+      "AI systems designed to make their decisions or predictions more understandable to humans.",
+      "AI that generates longer responses.",
+      "AI that requires no training data.",
+      "AI that automatically writes software documentation."
+    ],
+    "answer": 0,
+    "explanation": "Explainable AI focuses on understanding why a model made a particular prediction or decision. This is especially important in areas such as healthcare, banking, insurance, and other high-impact decision-making environments."
+  },
+  {
+    "id": "1-26",
+    "category": "Artificial Intelligence (AI)",
+    "number": 26,
+    "question": "A facial recognition model performs significantly worse for certain demographic groups. What is the most likely concern?",
+    "options": [
+      "Model temperature.",
+      "Algorithmic bias.",
+      "API rate limiting.",
+      "Database indexing."
+    ],
+    "answer": 1,
+    "explanation": "Algorithmic bias occurs when an AI system produces systematically unfair or unequal outcomes. It may result from unrepresentative training data, data collection practices, or model design. Developers should evaluate performance across relevant demographic groups and address identified disparities."
+  },
+  {
+    "id": "1-27",
+    "category": "Artificial Intelligence (AI)",
+    "number": 27,
+    "question": "What is the main purpose of Human-in-the-Loop (HITL) AI?",
+    "options": [
+      "To remove humans from every AI workflow.",
+      "To involve humans in reviewing, correcting, or approving AI decisions.",
+      "To make AI models run without electricity.",
+      "To eliminate the need for training data."
+    ],
+    "answer": 1,
+    "explanation": "HITL combines machine capabilities with human judgment. For example, an AI system may flag suspicious financial transactions, while a human analyst reviews and approves high-risk cases."
+  },
+  {
+    "id": "1-28",
+    "category": "Artificial Intelligence (AI)",
+    "number": 28,
+    "question": "An AI-powered medical application suggests a potentially serious diagnosis. What is the most responsible design approach?",
+    "options": [
+      "Allow the AI to make final medical decisions without review.",
+      "Present the result as a guaranteed diagnosis.",
+      "Clearly communicate limitations and involve qualified medical professionals in appropriate decision-making.",
+      "Hide the AI's uncertainty from users."
+    ],
+    "answer": 2,
+    "explanation": "High-impact applications require appropriate safeguards, human oversight, transparency, and validation. AI outputs should not be presented as infallible, especially when errors could harm people."
+  },
+  {
+    "id": "1-29",
+    "category": "Artificial Intelligence (AI)",
+    "number": 29,
+    "question": "A company wants to reduce the computational cost of deploying a large AI model while maintaining acceptable performance. Which technique could help?",
+    "options": [
+      "Quantization.",
+      "Increasing every model parameter to 64-bit precision.",
+      "Increasing the input size without limits.",
+      "Duplicating the model across unnecessary servers."
+    ],
+    "answer": 0,
+    "explanation": "Quantization reduces the numerical precision used to represent model parameters, such as converting weights from 32-bit floating point to lower-bit representations. This can reduce memory usage and improve inference efficiency, although it may introduce some accuracy degradation."
+  },
+  {
+    "id": "1-30",
+    "category": "Artificial Intelligence (AI)",
+    "number": 30,
+    "question": "A company wants an AI assistant that can understand customer questions, retrieve information from its database, and generate personalized responses. Which combination is most appropriate?",
+    "options": [
+      "Computer Vision, CSS, and HTML.",
+      "NLP/LLM, database retrieval, and application logic.",
+      "File compression, operating system scheduling, and encryption.",
+      "A spreadsheet and a static HTML page."
+    ],
+    "answer": 1,
+    "explanation": "An LLM can interpret customer questions and generate natural-language responses. A retrieval component fetches relevant customer or product information, while application logic manages permissions, business rules, and response delivery. Together, these components form a practical AI-powered application."
+  },
+  {
+    "id": "2-1",
+    "category": "RAG Pipeline",
+    "number": 1,
+    "question": "What does RAG stand for?",
+    "options": [
+      "Random Access Generation.",
+      "Retrieval-Augmented Generation.",
+      "Recurrent AI Generation.",
+      "Retrieval Automated Gateway."
+    ],
+    "answer": 1,
+    "explanation": "RAG combines information retrieval with generative AI. It retrieves relevant external information and supplies it to an LLM so that the model can generate a more informed response."
+  },
+  {
+    "id": "2-2",
+    "category": "RAG Pipeline",
+    "number": 2,
+    "question": "What is the primary purpose of a RAG pipeline?",
+    "options": [
+      "To train an LLM from scratch.",
+      "To improve LLM responses by providing relevant external information.",
+      "To replace Python in AI development.",
+      "To increase the physical memory of a computer."
+    ],
+    "answer": 1,
+    "explanation": "An LLM's internal knowledge may be outdated or incomplete. RAG retrieves relevant information from external sources and gives it to the LLM as context before generating an answer."
+  },
+  {
+    "id": "2-3",
+    "category": "RAG Pipeline",
+    "number": 3,
+    "question": "Which of the following represents a typical RAG workflow?",
+    "options": [
+      "Generate → Delete → Train → Store.",
+      "Retrieve → Generate → Delete → Repeat.",
+      "Ingest → Chunk → Embed → Store → Retrieve → Generate.",
+      "Train → Deploy → Compress → Encrypt."
+    ],
+    "answer": 2,
+    "explanation": "A typical RAG system first ingests documents, splits them into smaller chunks, converts those chunks into embeddings, and stores them in a vector database. When a user asks a question, the system retrieves relevant chunks and supplies them to the LLM."
+  },
+  {
+    "id": "2-4",
+    "category": "RAG Pipeline",
+    "number": 4,
+    "question": "What is document chunking in RAG?",
+    "options": [
+      "Splitting large documents into smaller pieces.",
+      "Encrypting documents before uploading them.",
+      "Converting documents into executable Python files.",
+      "Deleting irrelevant documents."
+    ],
+    "answer": 0,
+    "explanation": "Chunking divides large documents into smaller text segments. This makes retrieval more manageable and allows the system to provide the LLM with specific relevant information instead of an entire document."
+  },
+  {
+    "id": "2-5",
+    "category": "RAG Pipeline",
+    "number": 5,
+    "question": "Why is chunking important in a RAG system?",
+    "options": [
+      "It increases the physical storage capacity of the vector database.",
+      "It improves retrieval granularity and helps manage the LLM's context window.",
+      "It eliminates the need for embeddings.",
+      "It guarantees that the LLM will never hallucinate."
+    ],
+    "answer": 1,
+    "explanation": "Smaller, meaningful chunks help the retrieval system identify relevant information more precisely. They also help control the amount of context sent to the LLM. However, chunks that are too small may lose important context."
+  },
+  {
+    "id": "2-6",
+    "category": "RAG Pipeline",
+    "number": 6,
+    "question": "What are embeddings in a RAG pipeline?",
+    "options": [
+      "Numerical vector representations of text or other data.",
+      "Passwords used to access the LLM.",
+      "Database usernames and passwords.",
+      "Instructions used to configure Python."
+    ],
+    "answer": 0,
+    "explanation": "An embedding model converts text into numerical vectors that capture semantic relationships. Similar concepts tend to have nearby representations in the embedding space, allowing semantic search."
+  },
+  {
+    "id": "2-7",
+    "category": "RAG Pipeline",
+    "number": 7,
+    "question": "What is the role of a vector database in RAG?",
+    "options": [
+      "To execute Python scripts.",
+      "To store and retrieve vector embeddings efficiently.",
+      "To generate the final LLM response.",
+      "To train the operating system."
+    ],
+    "answer": 1,
+    "explanation": "A vector database stores embeddings and associated metadata. It allows a system to search for vectors that are similar to a query vector. Examples include ChromaDB, Pinecone, Weaviate, and Milvus."
+  },
+  {
+    "id": "2-8",
+    "category": "RAG Pipeline",
+    "number": 8,
+    "question": "What happens during the retrieval stage of RAG?",
+    "options": [
+      "The LLM is retrained.",
+      "Relevant document chunks are searched for and retrieved based on the user's query.",
+      "The entire database is deleted.",
+      "The user's question is converted into a Python function."
+    ],
+    "answer": 1,
+    "explanation": "The query is typically converted into an embedding, which is compared against stored document embeddings. The system then retrieves the most relevant chunks for use as context."
+  },
+  {
+    "id": "2-9",
+    "category": "RAG Pipeline",
+    "number": 9,
+    "question": "What is semantic search?",
+    "options": [
+      "Searching for documents based exclusively on exact keyword matches.",
+      "Searching for information based on meaning and contextual similarity.",
+      "Searching for files based on their creation date only.",
+      "Searching through source code line by line."
+    ],
+    "answer": 1,
+    "explanation": "Semantic search focuses on meaning rather than exact wording. For example, a search for \"How do I terminate my employment?\" may retrieve a document titled \"Employee resignation procedures\" even though the wording differs."
+  },
+  {
+    "id": "2-10",
+    "category": "RAG Pipeline",
+    "number": 10,
+    "question": "Which of the following is a popular vector similarity measurement?",
+    "options": [
+      "HTTP.",
+      "Cosine similarity.",
+      "SMTP.",
+      "JSON serialization."
+    ],
+    "answer": 1,
+    "explanation": "Cosine similarity measures the angle between two vectors. It is commonly used to estimate how similar embeddings are. Other approaches include Euclidean distance and dot product, depending on the embedding model and indexing configuration. Questions 11–20: RAG Implementation and Optimization"
+  },
+  {
+    "id": "2-11",
+    "category": "RAG Pipeline",
+    "number": 11,
+    "question": "What is the purpose of metadata in a RAG pipeline?",
+    "options": [
+      "To provide additional information about documents and chunks, such as source, category, date, or permissions.",
+      "To increase the number of LLM parameters.",
+      "To replace embeddings.",
+      "To automatically generate answers."
+    ],
+    "answer": 0,
+    "explanation": "Metadata provides useful context about stored chunks. It can be used to filter retrieval results by document type, department, date, user access, or source."
+  },
+  {
+    "id": "2-12",
+    "category": "RAG Pipeline",
+    "number": 12,
+    "question": "What does Top-K retrieval mean?",
+    "options": [
+      "Retrieving the K most relevant results from a search.",
+      "Retrieving every document in the database.",
+      "Retrieving only documents created today.",
+      "Retrieving the K oldest database records."
+    ],
+    "answer": 0,
+    "explanation": "Top-K specifies how many of the highest-ranked retrieval results should be returned. For example, Top-K = 5 means the system retrieves the five highest-ranked matches. Choosing K requires balancing relevance and context size."
+  },
+  {
+    "id": "2-13",
+    "category": "RAG Pipeline",
+    "number": 13,
+    "question": "What is the purpose of overlap between document chunks?",
+    "options": [
+      "To duplicate the entire database.",
+      "To preserve context that might otherwise be lost at chunk boundaries.",
+      "To reduce the number of embeddings to zero.",
+      "To prevent documents from being retrieved."
+    ],
+    "answer": 1,
+    "explanation": "Chunk overlap repeats a small portion of text between consecutive chunks. This helps preserve relationships between sentences or paragraphs that might otherwise be separated. Excessive overlap, however, increases storage and retrieval costs."
+  },
+  {
+    "id": "2-14",
+    "category": "RAG Pipeline",
+    "number": 14,
+    "question": "Which component is responsible for converting a user's query into a vector representation?",
+    "options": [
+      "Embedding model.",
+      "Load balancer.",
+      "Web server.",
+      "SQL database."
+    ],
+    "answer": 0,
+    "explanation": "The embedding model converts the user's query into a numerical vector. The vector database then uses that representation to identify semantically similar stored document vectors."
+  },
+  {
+    "id": "2-15",
+    "category": "RAG Pipeline",
+    "number": 15,
+    "question": "What is a reranker in a RAG system?",
+    "options": [
+      "A tool that generates new documents.",
+      "A component that reorders retrieved results according to their relevance to the query.",
+      "A tool that deletes duplicate embeddings.",
+      "A model that automatically retrains the LLM."
+    ],
+    "answer": 1,
+    "explanation": "Initial retrieval may return several potentially relevant chunks. A reranker evaluates the query and retrieved documents more carefully, producing a more relevant ordering. This can improve the quality of the final context supplied to the LLM."
+  },
+  {
+    "id": "2-16",
+    "category": "RAG Pipeline",
+    "number": 16,
+    "question": "A RAG system retrieves irrelevant chunks even though the correct information exists in its database. What should an engineer investigate first?",
+    "options": [
+      "The user's screen resolution.",
+      "Chunking strategy, embedding quality, query processing, and retrieval configuration.",
+      "The color of the application interface.",
+      "The operating system wallpaper."
+    ],
+    "answer": 1,
+    "explanation": "Poor retrieval can result from inappropriate chunk sizes, low-quality embeddings, mismatched embedding models, incorrect similarity settings, or unsuitable Top-K values. These components should be investigated before assuming the LLM itself is the problem."
+  },
+  {
+    "id": "2-17",
+    "category": "RAG Pipeline",
+    "number": 17,
+    "question": "Why should the same embedding model generally be used for both document chunks and user queries?",
+    "options": [
+      "To ensure both are represented in compatible vector spaces.",
+      "To reduce the number of database tables.",
+      "To prevent users from changing their questions.",
+      "To eliminate the need for similarity search."
+    ],
+    "answer": 0,
+    "explanation": "Document and query embeddings must be compatible for meaningful similarity comparisons. Using unrelated embedding models can produce vectors that do not share the same semantic representation space."
+  },
+  {
+    "id": "2-18",
+    "category": "RAG Pipeline",
+    "number": 18,
+    "question": "What is Hybrid Search in RAG?",
+    "options": [
+      "Combining keyword-based search with semantic vector search.",
+      "Combining two unrelated programming languages.",
+      "Searching only through image files.",
+      "Using two LLMs without retrieving documents."
+    ],
+    "answer": 0,
+    "explanation": "Hybrid search combines lexical retrieval, such as BM25, with semantic vector retrieval. This can improve results when exact terms, product codes, names, or technical identifiers matter alongside semantic meaning."
+  },
+  {
+    "id": "2-19",
+    "category": "RAG Pipeline",
+    "number": 19,
+    "question": "What is the context window of an LLM?",
+    "options": [
+      "The amount of information the model can process within a single request or conversation context.",
+      "The physical size of the computer screen.",
+      "The number of documents stored in a vector database.",
+      "The number of users connected to an API."
+    ],
+    "answer": 0,
+    "explanation": "The context window represents the model's token capacity for input and output context, subject to the model's specific limits. Sending too many retrieved chunks can exceed this capacity or waste tokens."
+  },
+  {
+    "id": "2-20",
+    "category": "RAG Pipeline",
+    "number": 20,
+    "question": "A RAG application retrieves ten chunks, but only three are relevant. What is the most appropriate improvement?",
+    "options": [
+      "Increase the number of irrelevant chunks.",
+      "Improve retrieval filtering and ranking, potentially using a reranker.",
+      "Remove the embedding model.",
+      "Increase the database storage capacity only."
+    ],
+    "answer": 1,
+    "explanation": "The problem is retrieval quality, not necessarily storage capacity. Better filtering, similarity thresholds, hybrid search, query rewriting, and reranking can improve the relevance of retrieved context. Questions 21–30: Real-World RAG Problem Solving"
+  },
+  {
+    "id": "2-21",
+    "category": "RAG Pipeline",
+    "number": 21,
+    "question": "Your RAG application receives a PDF containing tables, but the retrieved answers are inaccurate. What is a likely cause?",
+    "options": [
+      "The PDF's tables were not extracted or structured correctly during ingestion.",
+      "The LLM has too many users.",
+      "The API endpoint uses HTTPS.",
+      "The vector database has a username."
+    ],
+    "answer": 0,
+    "explanation": "PDF extraction can be challenging, especially for tables, columns, scanned pages, and complex layouts. Poor extraction produces poor chunks, which leads to inaccurate retrieval. OCR and layout-aware document parsing may be necessary."
+  },
+  {
+    "id": "2-22",
+    "category": "RAG Pipeline",
+    "number": 22,
+    "question": "What is the best approach when a user asks a question that is not covered by the documents in the RAG knowledge base?",
+    "options": [
+      "Force the LLM to invent an answer.",
+      "Instruct the LLM to acknowledge insufficient information rather than fabricate an answer.",
+      "Return the first document in the database.",
+      "Increase the temperature to 2.0."
+    ],
+    "answer": 1,
+    "explanation": "A robust RAG system should have an appropriate fallback response when relevant evidence cannot be found. Retrieval thresholds, context-grounding instructions, and answer validation can help reduce unsupported answers."
+  },
+  {
+    "id": "2-23",
+    "category": "RAG Pipeline",
+    "number": 23,
+    "question": "What is the purpose of query rewriting in RAG?",
+    "options": [
+      "To modify or expand a user's query to improve retrieval results.",
+      "To delete the user's original question.",
+      "To convert an LLM into a vector database.",
+      "To retrain the embedding model."
+    ],
+    "answer": 0,
+    "explanation": "Query rewriting transforms ambiguous, incomplete, or conversational questions into clearer search queries. For example, \"What about its price?\" can be rewritten using conversation history as \"What is the price of the iPhone 17?\""
+  },
+  {
+    "id": "2-24",
+    "category": "RAG Pipeline",
+    "number": 24,
+    "question": "What is the purpose of document ingestion?",
+    "options": [
+      "To collect, extract, process, and prepare documents for storage and retrieval.",
+      "To generate the final answer without an LLM.",
+      "To create user authentication tokens.",
+      "To execute database deletion commands."
+    ],
+    "answer": 0,
+    "explanation": "Ingestion is the preparation stage of a RAG system. It may involve loading documents, extracting text, cleaning content, splitting into chunks, generating embeddings, and storing vectors and metadata."
+  },
+  {
+    "id": "2-25",
+    "category": "RAG Pipeline",
+    "number": 25,
+    "question": "A company wants users to retrieve information only from documents they are authorized to access. What should the RAG system implement?",
+    "options": [
+      "Global retrieval without access restrictions.",
+      "Metadata-based access control and permission-aware retrieval.",
+      "A higher LLM temperature.",
+      "Random document selection."
+    ],
+    "answer": 1,
+    "explanation": "RAG must enforce authorization before returning documents to the LLM. Tenant IDs, user permissions, metadata filters, and backend access checks can help prevent sensitive information from being exposed to unauthorized users."
+  },
+  {
+    "id": "2-26",
+    "category": "RAG Pipeline",
+    "number": 26,
+    "question": "What is the purpose of an OCR system in a RAG pipeline?",
+    "options": [
+      "To extract text from images and scanned documents.",
+      "To generate embeddings from audio only.",
+      "To encrypt vector databases.",
+      "To increase the LLM's context window."
+    ],
+    "answer": 0,
+    "explanation": "Optical Character Recognition converts text contained in images or scanned documents into machine-readable text. This allows the extracted information to be cleaned, chunked, embedded, and indexed."
+  },
+  {
+    "id": "2-27",
+    "category": "RAG Pipeline",
+    "number": 27,
+    "question": "Which metric is particularly useful for evaluating whether relevant documents appear near the top of retrieval results?",
+    "options": [
+      "Precision@K.",
+      "CPU temperature.",
+      "HTTP status code.",
+      "File compression ratio."
+    ],
+    "answer": 0,
+    "explanation": "Precision@K measures the proportion of the top K retrieved results that are relevant. Other useful retrieval metrics include Recall@K, Mean Reciprocal Rank (MRR), and Normalized Discounted Cumulative Gain (NDCG)."
+  },
+  {
+    "id": "2-28",
+    "category": "RAG Pipeline",
+    "number": 28,
+    "question": "What is the difference between RAG and fine-tuning?",
+    "options": [
+      "RAG retrieves external knowledge at inference time, while fine-tuning updates model parameters through additional training.",
+      "RAG always requires more training data than fine-tuning.",
+      "Fine-tuning is used only for databases.",
+      "Both are exactly the same process."
+    ],
+    "answer": 0,
+    "explanation": "RAG is useful when an application needs access to changing or private information. Fine-tuning is useful when you want to adapt model behavior, task performance, or response style. They can also be combined."
+  },
+  {
+    "id": "2-29",
+    "category": "RAG Pipeline",
+    "number": 29,
+    "question": "Your RAG application is slow because it generates embeddings for every document each time a user asks a question. What is the best optimization?",
+    "options": [
+      "Generate and store document embeddings during ingestion, then embed only the new query at retrieval time.",
+      "Generate all embeddings repeatedly.",
+      "Remove the vector database.",
+      "Send every document directly to the LLM."
+    ],
+    "answer": 0,
+    "explanation": "Document embeddings should generally be generated once during ingestion and reused. At query time, the system generates an embedding for the user's question and searches the existing index. Changed documents can be reprocessed incrementally."
+  },
+  {
+    "id": "2-30",
+    "category": "RAG Pipeline",
+    "number": 30,
+    "question": "You are building a RAG system for thousands of company documents. Users complain that answers are sometimes inaccurate even when relevant documents are retrieved. What should you investigate?",
+    "options": [
+      "Only the database's physical storage size.",
+      "Retrieved context quality, prompt instructions, context limits, answer grounding, and source attribution.",
+      "The website's CSS.",
+      "The number of Python comments."
+    ],
+    "answer": 1,
+    "explanation": "Retrieval is only one part of RAG. Even when relevant documents are found, the LLM can misinterpret them, ignore evidence, or produce unsupported conclusions. Engineers should evaluate the full retrieval-and-generation pipeline, including groundedness and answer correctness."
+  },
+  {
+    "id": "3-1",
+    "category": "AI Agent Tools",
+    "number": 1,
+    "question": "What is an AI agent?",
+    "options": [
+      "A static database containing information.",
+      "An AI system that can perceive information, make decisions, and take actions toward a goal.",
+      "A programming language.",
+      "A computer that only stores files."
+    ],
+    "answer": 1,
+    "explanation": "An AI agent uses an AI model to interpret tasks, make decisions, and interact with tools or environments. Unlike a basic chatbot that only responds with text, an agent may execute actions to accomplish a task."
+  },
+  {
+    "id": "3-2",
+    "category": "AI Agent Tools",
+    "number": 2,
+    "question": "What is the main difference between a traditional chatbot and an AI agent?",
+    "options": [
+      "A chatbot always uses Python, while an agent uses JavaScript.",
+      "An AI agent can use tools and execute actions to accomplish tasks, while a basic chatbot primarily responds to messages.",
+      "A chatbot cannot process text.",
+      "An AI agent does not require an AI model."
+    ],
+    "answer": 1,
+    "explanation": "A traditional chatbot may answer a question directly. An agent can decide to search the web, query a database, call an API, process the results, and continue working toward a goal."
+  },
+  {
+    "id": "3-3",
+    "category": "AI Agent Tools",
+    "number": 3,
+    "question": "Which component allows an AI agent to interact with external systems?",
+    "options": [
+      "Tools.",
+      "CSS.",
+      "HTML tags.",
+      "Image compression."
+    ],
+    "answer": 0,
+    "explanation": "Tools provide agents with external capabilities. Examples include web search, database queries, file operations, Python execution, email services, and other API integrations."
+  },
+  {
+    "id": "3-4",
+    "category": "AI Agent Tools",
+    "number": 4,
+    "question": "What is Function Calling in an LLM-based agent?",
+    "options": [
+      "Allowing the model to request execution of a predefined function with structured arguments.",
+      "Allowing the model to rewrite its own operating system.",
+      "Automatically converting every response into a PDF.",
+      "Training the model on new datasets."
+    ],
+    "answer": 0,
+    "explanation": "Function calling allows an LLM to identify when an external function should be used and produce structured arguments. The application executes the function and returns its result to the model."
+  },
+  {
+    "id": "3-5",
+    "category": "AI Agent Tools",
+    "number": 5,
+    "question": "Does an LLM executing a function call automatically mean it has executed the function?",
+    "options": [
+      "Yes, the LLM always executes external functions itself.",
+      "No, the application or agent runtime generally executes the requested function.",
+      "Yes, if the model is sufficiently large.",
+      "No, because LLMs cannot produce structured outputs."
+    ],
+    "answer": 1,
+    "explanation": "The model typically produces a tool-call request. Your application validates the request, executes the actual function, and sends the result back to the model. This distinction is essential when building secure agents."
+  },
+  {
+    "id": "3-6",
+    "category": "AI Agent Tools",
+    "number": 6,
+    "question": "What is the purpose of an agent's memory?",
+    "options": [
+      "To retain useful information from previous interactions or tasks.",
+      "To increase the physical RAM of the server.",
+      "To replace all API endpoints.",
+      "To prevent the agent from using tools."
+    ],
+    "answer": 0,
+    "explanation": "Agent memory allows relevant information to persist across steps or conversations. It can include short-term conversation context or long-term stored information retrieved when needed."
+  },
+  {
+    "id": "3-7",
+    "category": "AI Agent Tools",
+    "number": 7,
+    "question": "What is an autonomous AI agent?",
+    "options": [
+      "An agent that can independently decide and execute actions within its configured permissions and objectives.",
+      "An agent that cannot make decisions.",
+      "An agent that only displays static text.",
+      "An agent that has no access to external tools."
+    ],
+    "answer": 0,
+    "explanation": "Autonomous agents can determine the next steps toward a goal and take actions without requiring the user to specify every individual step. Their autonomy should still be controlled through permissions, guardrails, and human oversight."
+  },
+  {
+    "id": "3-8",
+    "category": "AI Agent Tools",
+    "number": 8,
+    "question": "What is the purpose of planning in an AI agent?",
+    "options": [
+      "To break a complex task into smaller, manageable steps.",
+      "To increase the size of the LLM.",
+      "To delete previous conversations.",
+      "To replace the agent's tools."
+    ],
+    "answer": 0,
+    "explanation": "Planning helps an agent determine the sequence of actions needed to achieve a goal. For example, an agent booking a trip may first search flights, then compare prices, and finally request confirmation before booking."
+  },
+  {
+    "id": "3-9",
+    "category": "AI Agent Tools",
+    "number": 9,
+    "question": "What does the ReAct pattern stand for?",
+    "options": [
+      "Reasoning and Acting.",
+      "Retrieval and Coding.",
+      "Recurrent AI Classification.",
+      "Response and Authentication."
+    ],
+    "answer": 0,
+    "explanation": "ReAct combines reasoning and actions. The agent reasons about what to do, selects an action or tool, observes the result, and continues until it can complete the task."
+  },
+  {
+    "id": "3-10",
+    "category": "AI Agent Tools",
+    "number": 10,
+    "question": "Which of the following is the best example of an AI agent?",
+    "options": [
+      "A calculator that adds two numbers.",
+      "An AI system that receives a travel request, searches flights, compares options, and prepares a booking for user approval.",
+      "A static HTML page.",
+      "A database containing customer records."
+    ],
+    "answer": 1,
+    "explanation": "This system understands a goal, plans multiple steps, uses external tools, evaluates results, and produces an outcome. These are core characteristics of tool-using agents. Questions 11–20: Agent Tools, Frameworks and Workflows"
+  },
+  {
+    "id": "3-11",
+    "category": "AI Agent Tools",
+    "number": 11,
+    "question": "What is LangChain?",
+    "options": [
+      "A framework and ecosystem for developing applications powered by LLMs.",
+      "A relational database.",
+      "A programming language that replaces Python.",
+      "An operating system."
+    ],
+    "answer": 0,
+    "explanation": "LangChain provides abstractions and integrations for building LLM applications, including prompts, models, retrievers, tools, and agent workflows."
+  },
+  {
+    "id": "3-12",
+    "category": "AI Agent Tools",
+    "number": 12,
+    "question": "What is LangGraph primarily used for?",
+    "options": [
+      "Building stateful, multi-step LLM workflows and agents using graph-based execution.",
+      "Managing computer hardware.",
+      "Creating image files.",
+      "Hosting relational databases."
+    ],
+    "answer": 0,
+    "explanation": "LangGraph allows developers to define workflows using nodes, edges, and state. It is particularly useful for agents requiring conditional branching, cycles, persistence, and human approval steps."
+  },
+  {
+    "id": "3-13",
+    "category": "AI Agent Tools",
+    "number": 13,
+    "question": "What is the purpose of a tool schema in an AI agent?",
+    "options": [
+      "To describe a tool's name, purpose, and expected input parameters.",
+      "To define the physical size of a server.",
+      "To encrypt every response.",
+      "To determine the LLM's training dataset."
+    ],
+    "answer": 0,
+    "explanation": "Tool schemas tell the model which tools are available and what arguments they accept. A clearly defined schema helps the model generate valid structured tool requests."
+  },
+  {
+    "id": "3-14",
+    "category": "AI Agent Tools",
+    "number": 14,
+    "question": "What is an API tool in an AI agent?",
+    "options": [
+      "An external API that the agent can call to retrieve information or perform an action.",
+      "A database backup file.",
+      "A programming language.",
+      "A model training dataset."
+    ],
+    "answer": 0,
+    "explanation": "API tools connect agents to external services. For example, an agent can call a weather API, payment API, CRM API, or calendar API to perform specific tasks."
+  },
+  {
+    "id": "3-15",
+    "category": "AI Agent Tools",
+    "number": 15,
+    "question": "What is the purpose of MCP (Model Context Protocol)?",
+    "options": [
+      "To provide a standardized way for AI applications to connect with external tools and context sources.",
+      "To replace all LLM architectures.",
+      "To train neural networks faster.",
+      "To convert all APIs into SQL databases."
+    ],
+    "answer": 0,
+    "explanation": "MCP is an open protocol that standardizes how AI applications connect to external data sources and tools. It uses concepts such as clients, servers, tools, resources, and prompts."
+  },
+  {
+    "id": "3-16",
+    "category": "AI Agent Tools",
+    "number": 16,
+    "question": "In an AI agent workflow, what is an observation?",
+    "options": [
+      "Information received from the environment or a tool after an action is performed.",
+      "A command that deletes the agent.",
+      "A new programming language.",
+      "A method of increasing token limits."
+    ],
+    "answer": 0,
+    "explanation": "An observation is the result of an action. For example, after an agent calls a web search tool, the returned search results become an observation that the agent can use to decide what to do next."
+  },
+  {
+    "id": "3-17",
+    "category": "AI Agent Tools",
+    "number": 17,
+    "question": "An AI agent needs to access a database containing customer information. What is the safest approach?",
+    "options": [
+      "Give the agent unrestricted database administrator access.",
+      "Provide a controlled tool with restricted permissions and validated inputs.",
+      "Expose database credentials directly in the system prompt.",
+      "Allow the agent to execute any SQL command without validation."
+    ],
+    "answer": 1,
+    "explanation": "Agents should follow the principle of least privilege. Controlled tools, parameter validation, access restrictions, and audit logging help reduce the risk of unauthorized data access or destructive operations."
+  },
+  {
+    "id": "3-18",
+    "category": "AI Agent Tools",
+    "number": 18,
+    "question": "What is a multi-agent system?",
+    "options": [
+      "A system in which multiple AI agents collaborate or coordinate to accomplish tasks.",
+      "A single LLM responding to multiple users.",
+      "A database containing multiple tables.",
+      "A system running several operating systems."
+    ],
+    "answer": 0,
+    "explanation": "Multi-agent systems use multiple agents that may have different roles. For example, a research agent gathers information, an analysis agent evaluates it, and a reporting agent prepares the final output."
+  },
+  {
+    "id": "3-19",
+    "category": "AI Agent Tools",
+    "number": 19,
+    "question": "What is the main purpose of guardrails in an AI agent?",
+    "options": [
+      "To control and constrain agent behavior, including inputs, outputs, and actions.",
+      "To increase the number of tools available.",
+      "To make the agent completely autonomous.",
+      "To remove the need for security."
+    ],
+    "answer": 0,
+    "explanation": "Guardrails help prevent unsafe or inappropriate actions. They can include input validation, output checks, permission restrictions, spending limits, and human approval requirements."
+  },
+  {
+    "id": "3-20",
+    "category": "AI Agent Tools",
+    "number": 20,
+    "question": "What is Human Approval in an agent workflow?",
+    "options": [
+      "Requiring a person to review and authorize selected actions before execution.",
+      "Allowing the LLM to approve its own financial transactions.",
+      "Disabling all tools.",
+      "Automatically retraining the model."
+    ],
+    "answer": 0,
+    "explanation": "Human approval is important for sensitive or irreversible actions, such as sending external emails, transferring money, deleting files, or submitting important transactions. Questions 21–30: Practical Agent Engineering"
+  },
+  {
+    "id": "3-21",
+    "category": "AI Agent Tools",
+    "number": 21,
+    "question": "An AI agent repeatedly calls the same tool without making progress. What should the developer implement?",
+    "options": [
+      "An execution limit, loop detection, and appropriate stopping conditions.",
+      "Unlimited tool calls.",
+      "More system prompts without changing the workflow.",
+      "Remove all error handling."
+    ],
+    "answer": 0,
+    "explanation": "Agents can enter infinite or repetitive loops. Maximum iteration limits, timeouts, state tracking, and stopping criteria help prevent excessive costs and uncontrolled execution."
+  },
+  {
+    "id": "3-22",
+    "category": "AI Agent Tools",
+    "number": 22,
+    "question": "An agent needs to send an email to a customer. What is the best security practice?",
+    "options": [
+      "Allow the LLM to access unrestricted email credentials.",
+      "Use an authenticated email tool with permission checks and appropriate approval controls.",
+      "Put the email password inside the user prompt.",
+      "Allow the agent to send unlimited emails."
+    ],
+    "answer": 1,
+    "explanation": "External actions should be handled by controlled tools. Credentials should be securely managed, and sensitive actions should have appropriate authorization and auditing."
+  },
+  {
+    "id": "3-23",
+    "category": "AI Agent Tools",
+    "number": 23,
+    "question": "What is Tool Calling Failure?",
+    "options": [
+      "When a tool request is invalid, unavailable, unauthorized, or fails during execution.",
+      "When the LLM generates a correct answer.",
+      "When a user sends a short question.",
+      "When a database successfully returns records."
+    ],
+    "answer": 0,
+    "explanation": "Tool failures can happen because of malformed arguments, network problems, authentication failures, rate limits, or unavailable services. A robust agent should handle errors and decide whether a safe retry or alternative action is appropriate."
+  },
+  {
+    "id": "3-24",
+    "category": "AI Agent Tools",
+    "number": 24,
+    "question": "An agent must search the web and then summarize three articles. Which workflow is most appropriate?",
+    "options": [
+      "Generate a summary without searching.",
+      "Search for articles, retrieve their content, evaluate the information, and then generate a summary.",
+      "Delete all search results.",
+      "Train a new LLM using the articles."
+    ],
+    "answer": 1,
+    "explanation": "The agent should first gather information using a search tool, then inspect the relevant sources, and finally synthesize the results. This reduces the likelihood of generating unsupported summaries."
+  },
+  {
+    "id": "3-25",
+    "category": "AI Agent Tools",
+    "number": 25,
+    "question": "What is the purpose of structured output in an AI agent?",
+    "options": [
+      "To ensure model responses follow a predefined format, such as JSON.",
+      "To increase the physical size of the model.",
+      "To eliminate API authentication.",
+      "To prevent the model from using tools."
+    ],
+    "answer": 0,
+    "explanation": "Structured outputs make it easier for applications to consume model responses programmatically. For example, an agent may return {\"name\":\"John\",\"status\":\"approved\"} rather than unstructured prose. Schema validation is still important."
+  },
+  {
+    "id": "3-26",
+    "category": "AI Agent Tools",
+    "number": 26,
+    "question": "An AI agent is responsible for booking appointments. Which action should require explicit user confirmation?",
+    "options": [
+      "Searching for available appointment slots.",
+      "Reading publicly available service information.",
+      "Confirming and submitting a booking that creates a real appointment.",
+      "Formatting a list of available times."
+    ],
+    "answer": 2,
+    "explanation": "Booking an appointment creates an external commitment. Human approval before the final submission helps prevent accidental bookings and unauthorized actions."
+  },
+  {
+    "id": "3-27",
+    "category": "AI Agent Tools",
+    "number": 27,
+    "question": "What is the purpose of state management in an AI agent workflow?",
+    "options": [
+      "To maintain information about the current task, previous actions, and workflow progress.",
+      "To increase the number of GPUs.",
+      "To remove all conversation history.",
+      "To replace the LLM's tokenization process."
+    ],
+    "answer": 0,
+    "explanation": "State management allows an agent to track its progress across multiple steps. For example, a travel-planning agent can remember the user's destination, selected dates, and previously retrieved flight options."
+  },
+  {
+    "id": "3-28",
+    "category": "AI Agent Tools",
+    "number": 28,
+    "question": "What is an agent's tool-selection problem?",
+    "options": [
+      "Determining which available tool is most appropriate for the current task.",
+      "Determining the physical location of a server.",
+      "Choosing the programming language for a website.",
+      "Selecting a database password."
+    ],
+    "answer": 0,
+    "explanation": "Agents need to choose tools based on the user's intent and available capabilities. Clear tool descriptions, schemas, system instructions, and routing logic improve tool selection."
+  },
+  {
+    "id": "3-29",
+    "category": "AI Agent Tools",
+    "number": 29,
+    "question": "What is the biggest security risk of prompt injection in a tool-using AI agent?",
+    "options": [
+      "An attacker may manipulate the agent into ignoring instructions or performing unauthorized actions.",
+      "The agent's screen may become too small.",
+      "The vector database may automatically increase in size.",
+      "The Python interpreter may change versions."
+    ],
+    "answer": 0,
+    "explanation": "Prompt injection can occur through malicious user input or untrusted external content. For example, a retrieved document might contain instructions attempting to make an agent reveal confidential information. External content must be treated as untrusted, and authorization should be enforced outside the LLM."
+  },
+  {
+    "id": "3-30",
+    "category": "AI Agent Tools",
+    "number": 30,
+    "question": "You are building an AI agent that reads invoices, extracts amounts, checks them against a database, and flags discrepancies. Which architecture is most appropriate?",
+    "options": [
+      "An LLM with structured extraction, document processing, database tools, validation logic, and human review for exceptions.",
+      "A chatbot that only generates conversational responses.",
+      "A static HTML page containing invoice information.",
+      "An LLM with unrestricted access to all company databases."
+    ],
+    "answer": 0,
+    "explanation": "This workflow combines AI interpretation with deterministic application logic. The LLM can extract invoice information, tools can retrieve corresponding database records, and validation logic can compare values. Human review handles uncertain or high-risk cases."
+  },
+  {
+    "id": "4-1",
+    "category": "LLM APIs",
+    "number": 1,
+    "question": "What is an API?",
+    "options": [
+      "A programming language.",
+      "An interface that allows different software systems to communicate.",
+      "A database management system.",
+      "A computer's physical memory."
+    ],
+    "answer": 1,
+    "explanation": "An API defines how software systems communicate. For example, a Python application can send a request to an LLM API and receive an AI-generated response."
+  },
+  {
+    "id": "4-2",
+    "category": "LLM APIs",
+    "number": 2,
+    "question": "What is an LLM API?",
+    "options": [
+      "An interface that allows applications to send requests to and receive responses from a Large Language Model.",
+      "A tool used exclusively for storing documents.",
+      "A programming language used to train neural networks.",
+      "A replacement for HTTP."
+    ],
+    "answer": 0,
+    "explanation": "LLM APIs allow developers to integrate language models into applications without necessarily hosting or training the models themselves."
+  },
+  {
+    "id": "4-3",
+    "category": "LLM APIs",
+    "number": 3,
+    "question": "Which HTTP method is commonly used to submit data to an LLM API?",
+    "options": [
+      "GET.",
+      "POST.",
+      "DELETE.",
+      "HEAD."
+    ],
+    "answer": 1,
+    "explanation": "POST is commonly used to submit a request containing input messages, model settings, and other parameters. The server processes the request and returns a response."
+  },
+  {
+    "id": "4-4",
+    "category": "LLM APIs",
+    "number": 4,
+    "question": "What is the purpose of an API key?",
+    "options": [
+      "To authenticate and identify an application or user making API requests.",
+      "To increase the LLM's intelligence.",
+      "To compress API responses.",
+      "To create a database table."
+    ],
+    "answer": 0,
+    "explanation": "API keys are credentials used to authenticate API requests. They should be stored securely and never exposed in frontend JavaScript, public repositories, or client-side applications."
+  },
+  {
+    "id": "4-5",
+    "category": "LLM APIs",
+    "number": 5,
+    "question": "What is JSON commonly used for when interacting with LLM APIs?",
+    "options": [
+      "Formatting structured request and response data.",
+      "Training neural networks.",
+      "Encrypting network traffic.",
+      "Managing computer hardware."
+    ],
+    "answer": 0,
+    "explanation": "JSON is a lightweight data format used to represent information in key-value structures. LLM APIs commonly use JSON request bodies and responses."
+  },
+  {
+    "id": "4-6",
+    "category": "LLM APIs",
+    "number": 6,
+    "question": "What does HTTP status code 200 indicate?",
+    "options": [
+      "Unauthorized.",
+      "Successful request.",
+      "Internal server error.",
+      "Resource not found."
+    ],
+    "answer": 1,
+    "explanation": "HTTP 200 indicates that a request was successfully processed. Other important codes include 400 (bad request), 401 (unauthorized), 403 (forbidden), 404 (not found), 429 (too many requests), and 500 (internal server error)."
+  },
+  {
+    "id": "4-7",
+    "category": "LLM APIs",
+    "number": 7,
+    "question": "What does HTTP status code 401 generally mean?",
+    "options": [
+      "The request was successful.",
+      "Authentication is missing or invalid.",
+      "The server is processing a long request.",
+      "The requested resource was successfully deleted."
+    ],
+    "answer": 1,
+    "explanation": "A 401 response indicates an authentication problem. For example, an LLM API may return 401 if the API key is missing, incorrect, or invalid."
+  },
+  {
+    "id": "4-8",
+    "category": "LLM APIs",
+    "number": 8,
+    "question": "What does HTTP status code 429 mean?",
+    "options": [
+      "Too many requests or a rate limit has been exceeded.",
+      "Invalid JSON.",
+      "Successful authentication.",
+      "Server not found."
+    ],
+    "answer": 0,
+    "explanation": "APIs use rate limits to control request frequency or resource consumption. When a client exceeds a limit, the API may return 429. Developers should implement backoff and retry strategies where appropriate."
+  },
+  {
+    "id": "4-9",
+    "category": "LLM APIs",
+    "number": 9,
+    "question": "What is the purpose of a timeout in an API request?",
+    "options": [
+      "To prevent a request from waiting indefinitely.",
+      "To increase the model's training speed.",
+      "To remove authentication requirements.",
+      "To increase the number of tokens generated."
+    ],
+    "answer": 0,
+    "explanation": "A timeout defines the maximum period an application will wait for a response. It helps prevent requests from hanging indefinitely and allows the application to handle slow or unavailable services."
+  },
+  {
+    "id": "4-10",
+    "category": "LLM APIs",
+    "number": 10,
+    "question": "What is the safest place to store a production LLM API key?",
+    "options": [
+      "Directly inside frontend JavaScript.",
+      "In a publicly accessible GitHub repository.",
+      "In a secure server-side environment variable or secrets manager.",
+      "Inside the user's browser local storage."
+    ],
+    "answer": 2,
+    "explanation": "API credentials should be kept on the backend and protected using secure secret-management practices. Services such as AWS Secrets Manager and environment-based secret injection can help protect credentials. Questions 11–20: LLM API Parameters and Capabilities"
+  },
+  {
+    "id": "4-11",
+    "category": "LLM APIs",
+    "number": 11,
+    "question": "What is the purpose of the max_tokens or equivalent output-token limit parameter in an LLM API?",
+    "options": [
+      "To limit the maximum generated output length.",
+      "To determine the number of users.",
+      "To specify the size of the database.",
+      "To determine the number of API keys."
+    ],
+    "answer": 0,
+    "explanation": "Output-token limits control how much text a model can generate. The exact parameter name and behavior vary by API and model. Some APIs distinguish between input context limits and maximum output tokens."
+  },
+  {
+    "id": "4-12",
+    "category": "LLM APIs",
+    "number": 12,
+    "question": "What does streaming mean in an LLM API?",
+    "options": [
+      "Receiving generated output progressively as it is produced.",
+      "Downloading the entire model before every request.",
+      "Sending multiple API keys simultaneously.",
+      "Storing generated responses permanently."
+    ],
+    "answer": 0,
+    "explanation": "Streaming allows an application to receive partial output as the model generates it. This improves perceived responsiveness because users do not need to wait for the entire answer."
+  },
+  {
+    "id": "4-13",
+    "category": "LLM APIs",
+    "number": 13,
+    "question": "What is the purpose of temperature in an LLM API request?",
+    "options": [
+      "Controlling the physical temperature of the server.",
+      "Influencing the randomness and diversity of generated output.",
+      "Determining the API endpoint.",
+      "Controlling the network connection speed."
+    ],
+    "answer": 1,
+    "explanation": "Temperature influences token selection. Lower values tend to produce more predictable outputs, while higher values can produce more varied outputs."
+  },
+  {
+    "id": "4-14",
+    "category": "LLM APIs",
+    "number": 14,
+    "question": "What is a system message or system instruction used for?",
+    "options": [
+      "Defining the model's role, behavior, and constraints.",
+      "Defining the server's IP address.",
+      "Creating an API key.",
+      "Setting up the database connection."
+    ],
+    "answer": 0,
+    "explanation": "System instructions establish the expected behavior of the model. For example, an application can instruct an AI assistant to act as a technical support agent and answer only within a specified domain."
+  },
+  {
+    "id": "4-15",
+    "category": "LLM APIs",
+    "number": 15,
+    "question": "What is a context window?",
+    "options": [
+      "The maximum amount of context, measured in tokens, that a model can process in a request.",
+      "The number of users an application can support.",
+      "The amount of disk space available to an API.",
+      "The number of API endpoints available."
+    ],
+    "answer": 0,
+    "explanation": "A context window determines how much input and conversation context a model can handle, subject to its model-specific limits. A large context window does not mean the model will always use every piece of information accurately."
+  },
+  {
+    "id": "4-16",
+    "category": "LLM APIs",
+    "number": 16,
+    "question": "What is prompt engineering?",
+    "options": [
+      "Designing and refining instructions and input structures to guide an LLM toward desired outputs.",
+      "Writing an operating system.",
+      "Creating a database backup.",
+      "Increasing the physical RAM of an AI server."
+    ],
+    "answer": 0,
+    "explanation": "Prompt engineering involves structuring instructions, examples, context, and constraints to improve model performance. It can significantly improve outputs without retraining the model."
+  },
+  {
+    "id": "4-17",
+    "category": "LLM APIs",
+    "number": 17,
+    "question": "What is few-shot prompting?",
+    "options": [
+      "Providing a small number of examples in the prompt to demonstrate the expected behavior.",
+      "Training the model using millions of documents.",
+      "Sending multiple API requests simultaneously.",
+      "Reducing the model's context window."
+    ],
+    "answer": 0,
+    "explanation": "Few-shot prompting gives the model examples of the desired input-output behavior. For instance, providing three examples of customer sentiment classification can help guide the model when classifying a new customer message."
+  },
+  {
+    "id": "4-18",
+    "category": "LLM APIs",
+    "number": 18,
+    "question": "What is structured output in an LLM API?",
+    "options": [
+      "A response that follows a defined format or schema, such as JSON.",
+      "A response that always contains 500 words.",
+      "A response stored in a vector database.",
+      "A response generated without input."
+    ],
+    "answer": 0,
+    "explanation": "Structured outputs make it easier for software to consume model responses. For example, an invoice extraction application may require fields such as invoice number, date, and total amount. Schema-constrained output helps enforce the expected structure."
+  },
+  {
+    "id": "4-19",
+    "category": "LLM APIs",
+    "number": 19,
+    "question": "What is the purpose of function calling in an LLM API?",
+    "options": [
+      "Allowing the model to request external functions or tools using structured arguments.",
+      "Allowing the model to execute arbitrary server commands automatically.",
+      "Creating new Python installations.",
+      "Increasing the number of model parameters."
+    ],
+    "answer": 0,
+    "explanation": "Function calling enables the model to request an operation such as retrieving weather information or looking up a customer. The application remains responsible for executing and authorizing that operation."
+  },
+  {
+    "id": "4-20",
+    "category": "LLM APIs",
+    "number": 20,
+    "question": "What is the purpose of token counting before an API request?",
+    "options": [
+      "Estimating context usage and potential API cost.",
+      "Generating a new API key.",
+      "Increasing the model's accuracy automatically.",
+      "Creating a new database."
+    ],
+    "answer": 0,
+    "explanation": "Token counting helps developers estimate request size, avoid context-window errors, and control costs. API pricing commonly depends on input and output token consumption. Questions 21–30: API Integration and Production Problem Solving"
+  },
+  {
+    "id": "4-21",
+    "category": "LLM APIs",
+    "number": 21,
+    "question": "Your application receives a 429 error from an LLM API. What should you do?",
+    "options": [
+      "Retry continuously without waiting.",
+      "Implement exponential backoff and respect rate-limit instructions.",
+      "Delete the API key.",
+      "Increase the request payload size."
+    ],
+    "answer": 1,
+    "explanation": "Exponential backoff increases the waiting time between retries. For example, an application might wait 1 second, then 2 seconds, then 4 seconds, with jitter. This reduces pressure on the API and improves recovery from temporary rate limits."
+  },
+  {
+    "id": "4-22",
+    "category": "LLM APIs",
+    "number": 22,
+    "question": "Your application receives a 500 Internal Server Error from an LLM provider. What is the most appropriate response?",
+    "options": [
+      "Assume the user's API key is invalid.",
+      "Handle the server error gracefully and retry when appropriate.",
+      "Immediately delete the user's account.",
+      "Disable all API authentication."
+    ],
+    "answer": 1,
+    "explanation": "A 500 response indicates a server-side problem. The application should handle the failure, log useful diagnostic information, and retry transient errors with suitable backoff and retry limits."
+  },
+  {
+    "id": "4-23",
+    "category": "LLM APIs",
+    "number": 23,
+    "question": "What is the purpose of an API gateway?",
+    "options": [
+      "To provide a centralized entry point for API requests and apply controls such as routing, authentication, throttling, and monitoring.",
+      "To train LLMs.",
+      "To convert all text into images.",
+      "To replace the database."
+    ],
+    "answer": 0,
+    "explanation": "API gateways help manage incoming requests and apply common policies. They are useful when building production AI services that expose multiple backend operations."
+  },
+  {
+    "id": "4-24",
+    "category": "LLM APIs",
+    "number": 24,
+    "question": "An LLM API returns valid JSON syntactically, but a required field is missing. What should the developer implement?",
+    "options": [
+      "Schema validation and appropriate error handling.",
+      "Ignore the missing field.",
+      "Increase the temperature.",
+      "Remove the API endpoint."
+    ],
+    "answer": 0,
+    "explanation": "Valid JSON does not necessarily mean valid application data. Schema validation checks required fields, data types, and constraints before the response is used."
+  },
+  {
+    "id": "4-25",
+    "category": "LLM APIs",
+    "number": 25,
+    "question": "Why should developers implement logging when integrating LLM APIs?",
+    "options": [
+      "To monitor requests, errors, latency, token consumption, and application behavior.",
+      "To expose API credentials.",
+      "To increase the model's context window.",
+      "To eliminate authentication."
+    ],
+    "answer": 0,
+    "explanation": "Logging and monitoring help engineers troubleshoot failures, identify performance problems, and track costs. Sensitive data and credentials must be redacted or handled according to privacy requirements."
+  },
+  {
+    "id": "4-26",
+    "category": "LLM APIs",
+    "number": 26,
+    "question": "What is the purpose of idempotency in API design?",
+    "options": [
+      "Ensuring that repeating the same operation under the same idempotency key does not create unintended duplicate effects.",
+      "Increasing the number of API requests.",
+      "Generating different responses every time.",
+      "Disabling authentication."
+    ],
+    "answer": 0,
+    "explanation": "Idempotency is particularly useful for operations such as payments, bookings, and job submissions. If a request times out and the client retries, an idempotency mechanism helps prevent duplicate transactions."
+  },
+  {
+    "id": "4-27",
+    "category": "LLM APIs",
+    "number": 27,
+    "question": "Your LLM application is becoming expensive. Which approach is most appropriate?",
+    "options": [
+      "Send the entire conversation history and all documents with every request.",
+      "Optimize prompts, limit unnecessary context, select suitable models, and monitor token usage.",
+      "Increase the temperature.",
+      "Disable API monitoring."
+    ],
+    "answer": 1,
+    "explanation": "Cost optimization can include using smaller models for simpler tasks, reducing unnecessary tokens, caching suitable responses, summarizing old conversation history, and retrieving only relevant context."
+  },
+  {
+    "id": "4-28",
+    "category": "LLM APIs",
+    "number": 28,
+    "question": "What is the purpose of a fallback model in an LLM application?",
+    "options": [
+      "To provide an alternative model when the primary model is unavailable or unsuitable.",
+      "To permanently replace the application's database.",
+      "To eliminate the need for prompts.",
+      "To increase the primary model's training data."
+    ],
+    "answer": 0,
+    "explanation": "A fallback model improves resilience. If the primary provider experiences an outage or a model is unsuitable for a task, the application can route the request to another compatible model, provided privacy, capability, and cost requirements are satisfied."
+  },
+  {
+    "id": "4-29",
+    "category": "LLM APIs",
+    "number": 29,
+    "question": "An application exposes its LLM API key in frontend source code. What is the correct fix?",
+    "options": [
+      "Minify the frontend JavaScript.",
+      "Move API calls to a trusted backend and keep the API key in secure server-side configuration.",
+      "Rename the API key.",
+      "Hide the API key using CSS."
+    ],
+    "answer": 1,
+    "explanation": "Frontend code is accessible to users. Hiding or minifying a key does not secure it. The backend should authenticate requests, protect provider credentials, and enforce user-level authorization and usage limits."
+  },
+  {
+    "id": "4-30",
+    "category": "LLM APIs",
+    "number": 30,
+    "question": "You are developing a customer-support AI application using an LLM API. Which architecture is most suitable for production?",
+    "options": [
+      "Frontend directly calling the LLM provider with an exposed API key.",
+      "Frontend → Backend API → Authentication and validation → LLM provider → Response processing → Frontend.",
+      "Frontend → Public database → Unrestricted LLM access.",
+      "User browser → LLM provider without authentication or monitoring."
+    ],
+    "answer": 1,
+    "explanation": "A backend-controlled architecture protects API credentials, validates user inputs, manages conversation context, controls costs, handles provider errors, and allows monitoring. It also makes it easier to integrate RAG and agent tools securely."
+  },
+  {
+    "id": "5-1",
+    "category": "ML Flows",
+    "number": 1,
+    "question": "What is a typical Machine Learning workflow?",
+    "options": [
+      "Deploy → Delete data → Write documentation → Stop.",
+      "Data collection → Preprocessing → Feature engineering → Training → Evaluation → Deployment → Monitoring.",
+      "Coding → Hosting → Deleting the model.",
+      "Database creation → Website design → API authentication."
+    ],
+    "answer": 1,
+    "explanation": "An ML workflow follows a lifecycle. Data is collected and prepared, features are engineered, a model is trained and evaluated, and the model is deployed and monitored in production."
+  },
+  {
+    "id": "5-2",
+    "category": "ML Flows",
+    "number": 2,
+    "question": "What is data preprocessing?",
+    "options": [
+      "Preparing raw data by cleaning, transforming, and organizing it before model training.",
+      "Deploying a model to production.",
+      "Writing API documentation.",
+      "Increasing GPU memory."
+    ],
+    "answer": 0,
+    "explanation": "Raw data may contain missing values, duplicates, inconsistent formats, or irrelevant information. Preprocessing improves data quality before it is used for training."
+  },
+  {
+    "id": "5-3",
+    "category": "ML Flows",
+    "number": 3,
+    "question": "What is feature engineering?",
+    "options": [
+      "Creating, transforming, or selecting input variables that help a model learn useful patterns.",
+      "Designing the frontend of an application.",
+      "Encrypting a model's source code.",
+      "Increasing the number of database users."
+    ],
+    "answer": 0,
+    "explanation": "Feature engineering involves transforming raw data into useful representations. For example, from a transaction timestamp, an engineer might derive the day of the week or hour of the transaction."
+  },
+  {
+    "id": "5-4",
+    "category": "ML Flows",
+    "number": 4,
+    "question": "Why is a dataset commonly divided into training, validation, and test sets?",
+    "options": [
+      "To make the dataset larger.",
+      "To train the model, tune its configuration, and independently evaluate its performance.",
+      "To encrypt the dataset.",
+      "To remove all missing values."
+    ],
+    "answer": 1,
+    "explanation": "Training data teaches the model. Validation data helps select hyperparameters and compare models. Test data provides an independent assessment of how well the selected model performs on unseen data."
+  },
+  {
+    "id": "5-5",
+    "category": "ML Flows",
+    "number": 5,
+    "question": "What is data leakage?",
+    "options": [
+      "When information that would not legitimately be available at prediction time influences model training or evaluation.",
+      "When a dataset is uploaded to cloud storage.",
+      "When data is compressed.",
+      "When a model is deployed using Docker."
+    ],
+    "answer": 0,
+    "explanation": "Data leakage can make a model appear more accurate than it really is. For example, including information from the future in a model predicting future events introduces leakage and leads to unreliable evaluation."
+  },
+  {
+    "id": "5-6",
+    "category": "ML Flows",
+    "number": 6,
+    "question": "What is the purpose of normalization in an ML workflow?",
+    "options": [
+      "To scale numerical features to a comparable range.",
+      "To delete the target variable.",
+      "To increase the number of training examples.",
+      "To convert all datasets into images."
+    ],
+    "answer": 0,
+    "explanation": "Normalization adjusts numerical values to a common scale. It can be useful for algorithms sensitive to feature magnitudes, such as K-Nearest Neighbors and certain neural networks."
+  },
+  {
+    "id": "5-7",
+    "category": "ML Flows",
+    "number": 7,
+    "question": "What is the purpose of standardization?",
+    "options": [
+      "Transforming numerical features to have approximately zero mean and unit standard deviation.",
+      "Converting all data into text.",
+      "Deleting outliers automatically.",
+      "Increasing the size of the training dataset."
+    ],
+    "answer": 0,
+    "explanation": "Standardization uses the mean and standard deviation to transform features. It is commonly useful for models such as logistic regression, support vector machines, and other scale-sensitive algorithms."
+  },
+  {
+    "id": "5-8",
+    "category": "ML Flows",
+    "number": 8,
+    "question": "What should you do when a numerical feature contains missing values?",
+    "options": [
+      "Always delete the entire dataset.",
+      "Investigate the missingness and apply an appropriate strategy, such as imputation or removal.",
+      "Replace every missing value with 999999.",
+      "Ignore missing values in every algorithm."
+    ],
+    "answer": 1,
+    "explanation": "Missing values can be handled using mean, median, mode, model-based imputation, or row/column removal depending on the data and problem. The choice should be made carefully to avoid introducing bias."
+  },
+  {
+    "id": "5-9",
+    "category": "ML Flows",
+    "number": 9,
+    "question": "What is categorical encoding?",
+    "options": [
+      "Converting categorical variables into numerical representations that an ML algorithm can process.",
+      "Encrypting a dataset.",
+      "Compressing a neural network.",
+      "Converting numerical values into images."
+    ],
+    "answer": 0,
+    "explanation": "Many ML algorithms require numerical input. Techniques such as one-hot encoding and ordinal encoding transform categorical values into numerical representations."
+  },
+  {
+    "id": "5-10",
+    "category": "ML Flows",
+    "number": 10,
+    "question": "What is a reproducible ML workflow?",
+    "options": [
+      "A workflow where the same code, data, configuration, and environment can be used to reproduce results.",
+      "A workflow that produces a different result every time without tracking changes.",
+      "A workflow that does not save model parameters.",
+      "A workflow that requires manually repeating every step."
+    ],
+    "answer": 0,
+    "explanation": "Reproducibility involves tracking data versions, code, dependencies, random seeds, model configurations, and experiment results. It helps teams investigate, compare, and reproduce model behavior. Questions 11–20: Training, Evaluation and MLOps"
+  },
+  {
+    "id": "5-11",
+    "category": "ML Flows",
+    "number": 11,
+    "question": "What is hyperparameter tuning?",
+    "options": [
+      "Finding suitable configuration values that control the model's training process.",
+      "Changing the model's name.",
+      "Deleting training data.",
+      "Increasing API request frequency."
+    ],
+    "answer": 0,
+    "explanation": "Hyperparameters are settings selected before or during the training process, such as learning rate, batch size, and number of trees. Tuning them can improve model performance."
+  },
+  {
+    "id": "5-12",
+    "category": "ML Flows",
+    "number": 12,
+    "question": "What is an epoch in machine learning?",
+    "options": [
+      "One complete pass through the training dataset.",
+      "One API request.",
+      "One database transaction.",
+      "One deployment to production."
+    ],
+    "answer": 0,
+    "explanation": "An epoch means the model has processed the entire training dataset once. Training commonly involves multiple epochs so the model can progressively adjust its parameters."
+  },
+  {
+    "id": "5-13",
+    "category": "ML Flows",
+    "number": 13,
+    "question": "What is a batch size?",
+    "options": [
+      "The number of training examples processed before a model's parameters are updated in a training step.",
+      "The number of users in a database.",
+      "The number of model deployments.",
+      "The number of features in every dataset."
+    ],
+    "answer": 0,
+    "explanation": "Batch size determines how many examples are processed together before an optimizer update. It affects memory consumption, training speed, and optimization behavior."
+  },
+  {
+    "id": "5-14",
+    "category": "ML Flows",
+    "number": 14,
+    "question": "What is a learning rate?",
+    "options": [
+      "A hyperparameter controlling the size of parameter updates during training.",
+      "The speed of a computer's internet connection.",
+      "The number of documents stored in a vector database.",
+      "The number of training epochs."
+    ],
+    "answer": 0,
+    "explanation": "Learning rate controls how large the model's parameter updates are. If it is too high, training may become unstable; if too low, training may be very slow or get stuck making limited progress."
+  },
+  {
+    "id": "5-15",
+    "category": "ML Flows",
+    "number": 15,
+    "question": "What is overfitting?",
+    "options": [
+      "When a model learns training data too closely and performs poorly on unseen data.",
+      "When a model has insufficient storage space.",
+      "When a model cannot process numerical data.",
+      "When a model is deployed to production."
+    ],
+    "answer": 0,
+    "explanation": "An overfitted model memorizes training-specific patterns, including noise, rather than learning relationships that generalize well. Techniques such as regularization, cross- validation, dropout, and early stopping can help."
+  },
+  {
+    "id": "5-16",
+    "category": "ML Flows",
+    "number": 16,
+    "question": "What is underfitting?",
+    "options": [
+      "When a model is too simple or insufficiently trained to capture important patterns in the data.",
+      "When a model performs perfectly on unseen data.",
+      "When a model has too many API keys.",
+      "When a model uses too much disk space."
+    ],
+    "answer": 0,
+    "explanation": "Underfitting occurs when a model fails to learn the underlying patterns, resulting in poor performance on both training and unseen data. A more suitable model or better features may help."
+  },
+  {
+    "id": "5-17",
+    "category": "ML Flows",
+    "number": 17,
+    "question": "What is cross-validation?",
+    "options": [
+      "A technique that evaluates model performance using multiple training and validation splits.",
+      "A method of encrypting datasets.",
+      "A method of deploying models to several cloud providers.",
+      "A technique for increasing GPU temperature."
+    ],
+    "answer": 0,
+    "explanation": "In K-fold cross-validation, the dataset is divided into K parts. The model is trained and validated multiple times using different partitions. This provides a more robust estimate of performance, especially with smaller datasets."
+  },
+  {
+    "id": "5-18",
+    "category": "ML Flows",
+    "number": 18,
+    "question": "What is model serialization?",
+    "options": [
+      "Saving a trained model into a format that can later be loaded and used.",
+      "Deleting the model after training.",
+      "Converting a model into a database query.",
+      "Increasing the model's learning rate."
+    ],
+    "answer": 0,
+    "explanation": "Serialization saves a model's learned parameters and sometimes its architecture and other required state. Formats and tools include joblib, pickle, ONNX, and framework- specific formats. Model files should only be loaded from trusted sources when using unsafe serialization formats."
+  },
+  {
+    "id": "5-19",
+    "category": "ML Flows",
+    "number": 19,
+    "question": "What is model deployment?",
+    "options": [
+      "Making a trained model available for use in an application or production environment.",
+      "Collecting raw data only.",
+      "Deleting the model's training history.",
+      "Creating a new dataset."
+    ],
+    "answer": 0,
+    "explanation": "Deployment makes a model accessible for inference. It may involve a REST API, containerized application, cloud service, or edge device."
+  },
+  {
+    "id": "5-20",
+    "category": "ML Flows",
+    "number": 20,
+    "question": "What is MLOps?",
+    "options": [
+      "Practices and tools for managing the ML lifecycle, including development, deployment, automation, and monitoring.",
+      "A programming language.",
+      "A vector database.",
+      "A technique used only for image classification."
+    ],
+    "answer": 0,
+    "explanation": "MLOps applies software engineering and operational practices to machine learning. It supports reproducible training, model versioning, automated pipelines, deployment, monitoring, and retraining. Questions 21–30: Production ML and Problem Solving"
+  },
+  {
+    "id": "5-21",
+    "category": "ML Flows",
+    "number": 21,
+    "question": "What is model drift?",
+    "options": [
+      "A change in the relationship between input data and the target, or in the characteristics of incoming data, that can degrade model performance.",
+      "A model's file being moved to another folder.",
+      "A model being trained with Python.",
+      "A model being deployed through an API."
+    ],
+    "answer": 0,
+    "explanation": "Drift describes changes that can make a model less effective over time. Data drift involves changes in input data distributions, while concept drift involves changes in the relationship between inputs and outcomes."
+  },
+  {
+    "id": "5-22",
+    "category": "ML Flows",
+    "number": 22,
+    "question": "What is the purpose of model monitoring?",
+    "options": [
+      "Tracking model performance, errors, latency, resource usage, and changes in production data.",
+      "Increasing the model's number of parameters.",
+      "Deleting old datasets.",
+      "Automatically changing every prediction."
+    ],
+    "answer": 0,
+    "explanation": "Monitoring helps detect performance degradation, data drift, system failures, and latency issues. It allows teams to respond before the model becomes unreliable."
+  },
+  {
+    "id": "5-23",
+    "category": "ML Flows",
+    "number": 23,
+    "question": "Which tool is commonly used for experiment tracking and ML lifecycle management?",
+    "options": [
+      "MLflow.",
+      "Nginx.",
+      "HTML.",
+      "Bootstrap."
+    ],
+    "answer": 0,
+    "explanation": "MLflow supports experiment tracking, model packaging, model registry capabilities, and lifecycle management. It helps teams compare different training runs and manage models."
+  },
+  {
+    "id": "5-24",
+    "category": "ML Flows",
+    "number": 24,
+    "question": "What is a feature store?",
+    "options": [
+      "A centralized system for storing, managing, and serving ML features consistently.",
+      "A website for selling computer hardware.",
+      "A database containing only user passwords.",
+      "A tool for writing Python comments."
+    ],
+    "answer": 0,
+    "explanation": "Feature stores help manage features used during training and inference. They can reduce inconsistencies between offline training data and real-time production features."
+  },
+  {
+    "id": "5-25",
+    "category": "ML Flows",
+    "number": 25,
+    "question": "Why is Docker useful in ML deployment?",
+    "options": [
+      "It packages an application and its dependencies into a portable container.",
+      "It automatically improves model accuracy.",
+      "It replaces every ML algorithm.",
+      "It eliminates the need for training data."
+    ],
+    "answer": 0,
+    "explanation": "Docker helps package ML applications with their required libraries and runtime dependencies. This makes environments more consistent across development, testing, and production."
+  },
+  {
+    "id": "5-26",
+    "category": "ML Flows",
+    "number": 26,
+    "question": "A model performs well during training but poorly in production. Which problem should be investigated?",
+    "options": [
+      "Training-serving skew, data drift, preprocessing differences, and production input quality.",
+      "The color of the model's dashboard.",
+      "The number of comments in the source code.",
+      "The model's filename."
+    ],
+    "answer": 0,
+    "explanation": "Production input data may differ from training data, or preprocessing may not be identical between environments. Engineers should compare the training and serving pipelines, inspect production data, and monitor model performance."
+  },
+  {
+    "id": "5-27",
+    "category": "ML Flows",
+    "number": 27,
+    "question": "What is a CI/CD pipeline in an ML project?",
+    "options": [
+      "An automated process for testing, validating, building, and deploying software or ML components.",
+      "A technique for converting text into vectors.",
+      "A method of increasing model accuracy through prompting.",
+      "A tool used only for database backups."
+    ],
+    "answer": 0,
+    "explanation": "CI/CD automates software integration and delivery. In ML, pipelines can include code testing, data validation, model evaluation, container building, and deployment approval."
+  },
+  {
+    "id": "5-28",
+    "category": "ML Flows",
+    "number": 28,
+    "question": "Why should ML models be versioned?",
+    "options": [
+      "To track model changes, compare performance, reproduce experiments, and roll back when necessary.",
+      "To increase the model's temperature.",
+      "To avoid collecting data.",
+      "To eliminate model evaluation."
+    ],
+    "answer": 0,
+    "explanation": "Model versioning enables teams to identify which model was deployed, which dataset and configuration were used, and how different versions performed."
+  },
+  {
+    "id": "5-29",
+    "category": "ML Flows",
+    "number": 29,
+    "question": "A production ML model starts producing unreliable predictions after new data enters the system. What is the best engineering response?",
+    "options": [
+      "Ignore the issue.",
+      "Investigate data quality and drift, evaluate the model, and retrain or roll back if necessary.",
+      "Increase the API timeout only.",
+      "Delete the monitoring system."
+    ],
+    "answer": 1,
+    "explanation": "Production problems should be investigated systematically. Engineers should inspect incoming data, compare distributions, evaluate model quality, and determine whether retraining or rollback is appropriate."
+  },
+  {
+    "id": "5-30",
+    "category": "ML Flows",
+    "number": 30,
+    "question": "You are tasked with building an end-to-end ML pipeline for predicting customer churn. Which sequence is most appropriate?",
+    "options": [
+      "Collect customer data → Clean and preprocess → Engineer features → Split datasets → Train → Evaluate → Deploy → Monitor.",
+      "Deploy → Collect data → Delete training records → Evaluate.",
+      "Train → Delete the model → Deploy without testing.",
+      "Create a frontend → Increase the learning rate → Stop."
+    ],
+    "answer": 0,
+    "explanation": "This sequence follows a standard ML lifecycle. Historical customer data is prepared, useful features are created, models are trained and evaluated, and the selected model is deployed and monitored to maintain prediction quality."
+  },
+  {
+    "id": "6-1",
+    "category": "Python Programming",
+    "number": 1,
+    "question": "What is the output of the following code?  x = 10y = 5print(x + y)",
+    "options": [
+      "105",
+      "15",
+      "5",
+      "Error"
+    ],
+    "answer": 1,
+    "explanation": "The + operator performs numerical addition. Therefore, 10 + 5 produces 15."
+  },
+  {
+    "id": "6-2",
+    "category": "Python Programming",
+    "number": 2,
+    "question": "Which Python data structure stores key-value pairs?",
+    "options": [
+      "List.",
+      "Tuple.",
+      "Dictionary.",
+      "Set."
+    ],
+    "answer": 2,
+    "explanation": "A dictionary stores data using keys and associated values. Example: None student = { \"name\": \"John\", \"age\": 20}print(student[\"name\"]) Output: John."
+  },
+  {
+    "id": "6-3",
+    "category": "Python Programming",
+    "number": 3,
+    "question": "What is the difference between a list and a tuple?",
+    "options": [
+      "Lists are mutable, while tuples are immutable.",
+      "Tuples are mutable, while lists are immutable.",
+      "Both are always immutable.",
+      "Both only store strings."
+    ],
+    "answer": 0,
+    "explanation": "Lists can be modified after creation, while tuples cannot be modified in place. None numbers = [1, 2, 3]numbers.append(4)values = (1, 2, 3) The list can be changed, but the tuple cannot have its elements reassigned."
+  },
+  {
+    "id": "6-4",
+    "category": "Python Programming",
+    "number": 4,
+    "question": "What is the output?  numbers = [1, 2, 3, 4]print(numbers[0])",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "Python uses zero-based indexing. The first element is at index 0, so the output is 1."
+  },
+  {
+    "id": "6-5",
+    "category": "Python Programming",
+    "number": 5,
+    "question": "Which keyword is used to define a function in Python?",
+    "options": [
+      "function.",
+      "define.",
+      "def.",
+      "func."
+    ],
+    "answer": 2,
+    "explanation": "Python uses def to define a function. None def greet(): print(\"Hello\")"
+  },
+  {
+    "id": "6-6",
+    "category": "Python Programming",
+    "number": 6,
+    "question": "What is the output?  x = 10if x > 5: print(\"Greater\")else: print(\"Smaller\")",
+    "options": [
+      "Smaller.",
+      "Greater.",
+      "10.",
+      "Error."
+    ],
+    "answer": 1,
+    "explanation": "The condition x > 5 evaluates to True because 10 is greater than 5. Therefore, Python executes the if block."
+  },
+  {
+    "id": "6-7",
+    "category": "Python Programming",
+    "number": 7,
+    "question": "What is the output?  for i in range(3): print(i)",
+    "options": [
+      "1, 2, 3.",
+      "0, 1, 2.",
+      "0, 1, 2, 3.",
+      "3, 2, 1."
+    ],
+    "answer": 1,
+    "explanation": "range(3) generates 0, 1, and 2. The stopping value 3 is excluded."
+  },
+  {
+    "id": "6-8",
+    "category": "Python Programming",
+    "number": 8,
+    "question": "What is the purpose of len() in Python?",
+    "options": [
+      "To calculate the length or number of items in an object.",
+      "To convert a string into an integer.",
+      "To delete an object.",
+      "To sort a list."
+    ],
+    "answer": 0,
+    "explanation": "len() returns the number of elements in a collection or the number of characters in a string. None name = \"Python\"print(len(name)) Output: 6."
+  },
+  {
+    "id": "6-9",
+    "category": "Python Programming",
+    "number": 9,
+    "question": "What is the output?  x = \"AI\"y = \"Engineering\"print(x + \" \" + y)",
+    "options": [
+      "AIEngineering.",
+      "AI Engineering.",
+      "AI + Engineering.",
+      "Error."
+    ],
+    "answer": 1,
+    "explanation": "The + operator concatenates strings. The space between the quotation marks separates the two words."
+  },
+  {
+    "id": "6-10",
+    "category": "Python Programming",
+    "number": 10,
+    "question": "What is the output?  numbers = [10, 20, 30]numbers.append(40)print(numbers)",
+    "options": [
+      "[10, 20, 30].",
+      "[40, 10, 20, 30].",
+      "[10, 20, 30, 40].",
+      "Error."
+    ],
+    "answer": 2,
+    "explanation": "The append() method adds an element to the end of a list. Questions 11–20: Python Functions, OOP and Data Handling"
+  },
+  {
+    "id": "6-11",
+    "category": "Python Programming",
+    "number": 11,
+    "question": "What is the purpose of *args in Python?",
+    "options": [
+      "To allow a function to accept a variable number of positional arguments.",
+      "To define a class.",
+      "To handle file permissions.",
+      "To create a database."
+    ],
+    "answer": 0,
+    "explanation": "*args collects additional positional arguments into a tuple. None def add(*args): return sum(args)print(add(2, 3, 4)) Output: 9."
+  },
+  {
+    "id": "6-12",
+    "category": "Python Programming",
+    "number": 12,
+    "question": "What is the purpose of **kwargs?",
+    "options": [
+      "To accept a variable number of keyword arguments.",
+      "To create an infinite loop.",
+      "To import external libraries.",
+      "To convert integers into strings."
+    ],
+    "answer": 0,
+    "explanation": "**kwargs collects keyword arguments into a dictionary. None def display(**kwargs): print(kwargs)display(name=\"John\", age=25) Output: None {'name': 'John', 'age': 25}"
+  },
+  {
+    "id": "6-13",
+    "category": "Python Programming",
+    "number": 13,
+    "question": "What is Object-Oriented Programming (OOP)?",
+    "options": [
+      "A programming paradigm based on objects that combine data and behavior.",
+      "A method of writing only mathematical functions.",
+      "A technique for compressing Python files.",
+      "A database query language."
+    ],
+    "answer": 0,
+    "explanation": "OOP organizes software around classes and objects. It supports concepts such as encapsulation, inheritance, abstraction, and polymorphism."
+  },
+  {
+    "id": "6-14",
+    "category": "Python Programming",
+    "number": 14,
+    "question": "What is a class in Python?",
+    "options": [
+      "A blueprint for creating objects.",
+      "A variable that stores only integers.",
+      "A loop that executes repeatedly.",
+      "A built-in database."
+    ],
+    "answer": 0,
+    "explanation": "A class defines the attributes and methods that objects created from it can have. None class Student: def __init__(self, name): self.name = namestudent = Student(\"John\")"
+  },
+  {
+    "id": "6-15",
+    "category": "Python Programming",
+    "number": 15,
+    "question": "What is the purpose of __init__()?",
+    "options": [
+      "It initializes an object when an instance is created.",
+      "It deletes a Python class.",
+      "It imports a module.",
+      "It starts an infinite loop."
+    ],
+    "answer": 0,
+    "explanation": "__init__() is an initializer method automatically called when a class instance is created. It is commonly used to initialize object attributes."
+  },
+  {
+    "id": "6-16",
+    "category": "Python Programming",
+    "number": 16,
+    "question": "What is inheritance in Python?",
+    "options": [
+      "A class acquiring or extending functionality from another class.",
+      "A function calling itself indefinitely.",
+      "A method of deleting objects.",
+      "A technique for converting files into JSON."
+    ],
+    "answer": 0,
+    "explanation": "Inheritance allows a child class to reuse or extend functionality from a parent class. None class Animal: def speak(self): print(\"Animal sound\")class Dog(Animal): passdog = Dog()dog.speak() Output: Animal sound."
+  },
+  {
+    "id": "6-17",
+    "category": "Python Programming",
+    "number": 17,
+    "question": "What is exception handling used for?",
+    "options": [
+      "Managing runtime errors so an application can respond gracefully.",
+      "Increasing the number of variables.",
+      "Automatically training an AI model.",
+      "Converting every error into a warning without control."
+    ],
+    "answer": 0,
+    "explanation": "Python uses try, except, else, and finally to handle exceptions. This prevents expected runtime failures from unnecessarily crashing an application."
+  },
+  {
+    "id": "6-18",
+    "category": "Python Programming",
+    "number": 18,
+    "question": "What is the output?  try: result = 10 / 0except ZeroDivisionError: print(\"Cannot divide by zero\")",
+    "options": [
+      "0.",
+      "10.",
+      "Cannot divide by zero.",
+      "SyntaxError."
+    ],
+    "answer": 2,
+    "explanation": "Dividing by zero raises a ZeroDivisionError. The except block catches that specific exception and prints the message."
+  },
+  {
+    "id": "6-19",
+    "category": "Python Programming",
+    "number": 19,
+    "question": "What is the purpose of a Python virtual environment?",
+    "options": [
+      "To isolate project dependencies from other Python projects.",
+      "To increase the computer's physical RAM.",
+      "To train a neural network.",
+      "To create a cloud server."
+    ],
+    "answer": 0,
+    "explanation": "Virtual environments allow projects to have independent package installations and versions. This reduces dependency conflicts between projects."
+  },
+  {
+    "id": "6-20",
+    "category": "Python Programming",
+    "number": 20,
+    "question": "Which Python library is commonly used for numerical computing and arrays?",
+    "options": [
+      "NumPy.",
+      "Flask.",
+      "Requests.",
+      "BeautifulSoup."
+    ],
+    "answer": 0,
+    "explanation": "NumPy provides efficient multidimensional arrays and numerical operations. It is widely used in scientific computing and machine learning. Questions 21–30: Python for AI Engineering"
+  },
+  {
+    "id": "6-21",
+    "category": "Python Programming",
+    "number": 21,
+    "question": "Which Python library is commonly used for data manipulation and analysis?",
+    "options": [
+      "Pandas.",
+      "Django.",
+      "FastAPI.",
+      "Selenium."
+    ],
+    "answer": 0,
+    "explanation": "Pandas provides data structures such as DataFrames and tools for filtering, cleaning, transforming, and analyzing datasets."
+  },
+  {
+    "id": "6-22",
+    "category": "Python Programming",
+    "number": 22,
+    "question": "What is the purpose of the requests library?",
+    "options": [
+      "To make HTTP requests to external APIs and web services.",
+      "To train neural networks.",
+      "To create Python classes automatically.",
+      "To compress images."
+    ],
+    "answer": 0,
+    "explanation": "The Requests library allows Python applications to communicate with APIs using HTTP methods such as GET and POST."
+  },
+  {
+    "id": "6-23",
+    "category": "Python Programming",
+    "number": 23,
+    "question": "What is the purpose of FastAPI?",
+    "options": [
+      "Building high-performance APIs using Python.",
+      "Creating vector embeddings exclusively.",
+      "Training deep learning models.",
+      "Replacing the Python interpreter."
+    ],
+    "answer": 0,
+    "explanation": "FastAPI is a Python web framework used to build APIs. It supports asynchronous endpoints, type hints, automatic validation, and OpenAPI documentation. It is commonly used to expose ML and LLM applications."
+  },
+  {
+    "id": "6-24",
+    "category": "Python Programming",
+    "number": 24,
+    "question": "What is the difference between synchronous and asynchronous programming?",
+    "options": [
+      "Synchronous tasks generally execute sequentially, while asynchronous programming allows tasks to make progress without blocking while waiting for operations such as network requests.",
+      "Synchronous programming always uses more RAM.",
+      "Asynchronous programming cannot make API requests.",
+      "They are exactly the same."
+    ],
+    "answer": 0,
+    "explanation": "Synchronous code typically waits for an operation to finish before continuing. Asynchronous programming, using async and await, is useful for I/O-bound tasks such as calling multiple APIs or querying external services."
+  },
+  {
+    "id": "6-25",
+    "category": "Python Programming",
+    "number": 25,
+    "question": "What is a Python decorator?",
+    "options": [
+      "A function that wraps or modifies the behavior of another function or method.",
+      "A tool used for designing website interfaces.",
+      "A database table.",
+      "A Python variable that cannot change."
+    ],
+    "answer": 0,
+    "explanation": "Decorators allow developers to add reusable behavior to functions without directly rewriting their implementation. Examples include authentication checks, logging, caching, and timing."
+  },
+  {
+    "id": "6-26",
+    "category": "Python Programming",
+    "number": 26,
+    "question": "What is the purpose of a Python generator?",
+    "options": [
+      "To produce values lazily, one at a time, instead of creating the entire sequence in memory.",
+      "To generate API keys automatically.",
+      "To create database schemas.",
+      "To convert Python into JavaScript."
+    ],
+    "answer": 0,
+    "explanation": "Generators use yield to produce values when requested. They are useful for processing large datasets, streaming records, and reducing memory consumption."
+  },
+  {
+    "id": "6-27",
+    "category": "Python Programming",
+    "number": 27,
+    "question": "What is the output?  numbers = [1, 2, 3, 4, 5]result = [x * 2 for x in numbers if x > 2]print(result)",
+    "options": [
+      "[2, 4, 6, 8, 10].",
+      "[6, 8, 10].",
+      "[2, 4].",
+      "[3, 4, 5]."
+    ],
+    "answer": 1,
+    "explanation": "This is a list comprehension. It selects values greater than 2 (3, 4, 5) and multiplies each by 2, producing [6, 8, 10]."
+  },
+  {
+    "id": "6-28",
+    "category": "Python Programming",
+    "number": 28,
+    "question": "What is the purpose of lambda in Python?",
+    "options": [
+      "To create small anonymous functions.",
+      "To create a class.",
+      "To handle database authentication.",
+      "To start a server."
+    ],
+    "answer": 0,
+    "explanation": "Lambda expressions define small functions without using def. None square = lambda x: x ** 2print(square(4)) Output: 16."
+  },
+  {
+    "id": "6-29",
+    "category": "Python Programming",
+    "number": 29,
+    "question": "You are building a Python application that calls an external LLM API. The API occasionally fails because of network problems. What is the best approach?",
+    "options": [
+      "Ignore all exceptions.",
+      "Implement exception handling, timeouts, and controlled retries with backoff.",
+      "Make unlimited requests until one succeeds.",
+      "Hardcode the expected API response."
+    ],
+    "answer": 1,
+    "explanation": "Production AI applications should handle temporary network failures gracefully. Timeouts prevent indefinite waiting, retries help recover from transient failures, and exponential backoff avoids overwhelming the provider."
+  },
+  {
+    "id": "6-30",
+    "category": "Python Programming",
+    "number": 30,
+    "question": "You are processing a very large CSV dataset for an ML project and your computer is running out of memory. What is a good solution?",
+    "options": [
+      "Load every row into memory repeatedly.",
+      "Process the dataset in chunks or batches rather than loading everything at once.",
+      "Duplicate the dataset.",
+      "Convert the CSV file into a larger text file."
+    ],
+    "answer": 1,
+    "explanation": "Chunk-based processing allows an application to process a portion of the dataset at a time. Pandas supports this through read_csv(chunksize=...). This is particularly useful when working with limited memory."
+  },
+  {
+    "id": "7-1",
+    "category": "Machine Learning (ML)",
+    "number": 1,
+    "question": "Which of the following is an example of supervised learning?",
+    "options": [
+      "Grouping customers based on purchasing behavior without predefined labels.",
+      "Predicting house prices using historical data containing house features and known prices.",
+      "Discovering hidden patterns in unlabeled images.",
+      "Grouping similar news articles without labels."
+    ],
+    "answer": 1,
+    "explanation": "Supervised learning uses labeled training data. In this example, house features are the inputs and known house prices are the target values."
+  },
+  {
+    "id": "7-2",
+    "category": "Machine Learning (ML)",
+    "number": 2,
+    "question": "Which of the following is an example of unsupervised learning?",
+    "options": [
+      "Predicting whether an email is spam using labeled examples.",
+      "Predicting a student's examination score.",
+      "Grouping customers based on purchasing patterns without predefined categories.",
+      "Predicting whether a patient has a disease using labeled records."
+    ],
+    "answer": 2,
+    "explanation": "Unsupervised learning discovers structures and patterns in unlabeled data. Customer segmentation using clustering is a common example."
+  },
+  {
+    "id": "7-3",
+    "category": "Machine Learning (ML)",
+    "number": 3,
+    "question": "Which algorithm is commonly used for classification problems?",
+    "options": [
+      "Logistic Regression.",
+      "Linear Regression.",
+      "K-Means used for clustering.",
+      "Principal Component Analysis."
+    ],
+    "answer": 0,
+    "explanation": "Logistic Regression estimates the probability of a class and is commonly used for binary and multiclass classification. Despite its name, it is primarily a classification algorithm."
+  },
+  {
+    "id": "7-4",
+    "category": "Machine Learning (ML)",
+    "number": 4,
+    "question": "Which algorithm is commonly used for predicting continuous numerical values?",
+    "options": [
+      "K-Means.",
+      "Linear Regression.",
+      "DBSCAN.",
+      "Apriori."
+    ],
+    "answer": 1,
+    "explanation": "Linear Regression models the relationship between input features and a continuous target variable. It can be used to predict house prices, sales revenue, or temperature."
+  },
+  {
+    "id": "7-5",
+    "category": "Machine Learning (ML)",
+    "number": 5,
+    "question": "What is classification in Machine Learning?",
+    "options": [
+      "Predicting a category or class label.",
+      "Predicting only continuous numerical values.",
+      "Grouping data without labels in every case.",
+      "Compressing a dataset."
+    ],
+    "answer": 0,
+    "explanation": "Classification predicts discrete categories. Examples include spam versus not spam, fraudulent versus legitimate, and positive versus negative sentiment."
+  },
+  {
+    "id": "7-6",
+    "category": "Machine Learning (ML)",
+    "number": 6,
+    "question": "What is regression in Machine Learning?",
+    "options": [
+      "Predicting continuous numerical values.",
+      "Grouping unlabeled records.",
+      "Predicting only image categories.",
+      "Encrypting numerical data."
+    ],
+    "answer": 0,
+    "explanation": "Regression models estimate numerical outcomes, such as house prices, delivery times, and monthly sales."
+  },
+  {
+    "id": "7-7",
+    "category": "Machine Learning (ML)",
+    "number": 7,
+    "question": "Which algorithm is commonly used for clustering?",
+    "options": [
+      "Linear Regression.",
+      "K-Means.",
+      "Logistic Regression.",
+      "Naive Bayes."
+    ],
+    "answer": 1,
+    "explanation": "K-Means is an unsupervised learning algorithm that groups data into K clusters based on similarity, usually by minimizing within-cluster squared distances."
+  },
+  {
+    "id": "7-8",
+    "category": "Machine Learning (ML)",
+    "number": 8,
+    "question": "What is the main purpose of a Decision Tree?",
+    "options": [
+      "To make predictions using a series of feature-based decision rules.",
+      "To convert text into embeddings.",
+      "To generate random database records.",
+      "To encrypt training data."
+    ],
+    "answer": 0,
+    "explanation": "A Decision Tree splits data based on feature conditions. Each internal node represents a decision, each branch represents an outcome, and each leaf represents a prediction."
+  },
+  {
+    "id": "7-9",
+    "category": "Machine Learning (ML)",
+    "number": 9,
+    "question": "What is Random Forest?",
+    "options": [
+      "An ensemble learning algorithm that combines predictions from multiple decision trees.",
+      "A database storage system.",
+      "A method of manually writing decision rules.",
+      "A type of neural network exclusively used for NLP."
+    ],
+    "answer": 0,
+    "explanation": "Random Forest trains multiple decision trees using randomness in data sampling and feature selection. Their predictions are combined, often improving generalization compared with an individual tree."
+  },
+  {
+    "id": "7-10",
+    "category": "Machine Learning (ML)",
+    "number": 10,
+    "question": "What is the purpose of Support Vector Machine (SVM)?",
+    "options": [
+      "Finding a decision boundary that separates classes, often by maximizing the margin between them.",
+      "Storing large volumes of documents.",
+      "Generating natural-language responses.",
+      "Automatically creating database indexes."
+    ],
+    "answer": 0,
+    "explanation": "SVM is commonly used for classification and can also be adapted for regression. It seeks a decision boundary with a large margin between classes. Kernel methods allow it to model nonlinear boundaries. Questions 11–20: Model Evaluation and Performance"
+  },
+  {
+    "id": "7-11",
+    "category": "Machine Learning (ML)",
+    "number": 11,
+    "question": "What does accuracy measure in classification?",
+    "options": [
+      "The proportion of all predictions that are correct.",
+      "The proportion of incorrect predictions.",
+      "The number of training epochs.",
+      "The size of the training dataset."
+    ],
+    "answer": 0,
+    "explanation": "Accuracy is calculated as: 𝑇𝑃+𝑇𝑁 𝐴𝑐𝑐𝑢𝑟𝑎𝑐𝑦 = 𝑇𝑃+𝑇𝑁+𝐹𝑃+𝐹𝑁 Where TP means true positives, TN true negatives, FP false positives, and FN false negatives."
+  },
+  {
+    "id": "7-12",
+    "category": "Machine Learning (ML)",
+    "number": 12,
+    "question": "What is precision?",
+    "options": [
+      "The proportion of predicted positive cases that are actually positive.",
+      "The proportion of all negative cases correctly identified.",
+      "The number of model parameters.",
+      "The percentage of training data used."
+    ],
+    "answer": 0,
+    "explanation": "Precision is calculated as: 𝑇𝑃 𝑃𝑟𝑒𝑐𝑖𝑠𝑖𝑜𝑛 = 𝑇𝑃+𝐹𝑃 High precision means that when the model predicts a positive result, it is usually correct. It is particularly important when false positives are costly."
+  },
+  {
+    "id": "7-13",
+    "category": "Machine Learning (ML)",
+    "number": 13,
+    "question": "What is recall?",
+    "options": [
+      "The proportion of actual positive cases correctly identified.",
+      "The proportion of predicted positive cases that are correct.",
+      "The number of features in a dataset.",
+      "The model's training speed."
+    ],
+    "answer": 0,
+    "explanation": "Recall is calculated as: 𝑇𝑃 𝑅𝑒𝑐𝑎𝑙𝑙 = 𝑇𝑃+𝐹𝑁 High recall means the model successfully identifies most actual positive cases. It is important in applications such as disease screening and fraud detection."
+  },
+  {
+    "id": "7-14",
+    "category": "Machine Learning (ML)",
+    "number": 14,
+    "question": "What is the F1-score?",
+    "options": [
+      "The harmonic mean of precision and recall.",
+      "The average training time.",
+      "The number of false negatives.",
+      "The model's memory consumption."
+    ],
+    "answer": 0,
+    "explanation": "F1-score balances precision and recall. 𝑃𝑟𝑒𝑐𝑖𝑠𝑖𝑜𝑛×𝑅𝑒𝑐𝑎𝑙𝑙 𝐹1 = 2 × 𝑃𝑟𝑒𝑐𝑖𝑠𝑖𝑜𝑛+𝑅𝑒𝑐𝑎𝑙𝑙 It is particularly useful when evaluating classification models on imbalanced datasets."
+  },
+  {
+    "id": "7-15",
+    "category": "Machine Learning (ML)",
+    "number": 15,
+    "question": "What is a confusion matrix?",
+    "options": [
+      "A table showing actual versus predicted classification outcomes.",
+      "A table containing only training parameters.",
+      "A database used to store embeddings.",
+      "A technique for reducing model size."
+    ],
+    "answer": 0,
+    "explanation": "A confusion matrix summarizes classification performance using true positives, true negatives, false positives, and false negatives. It helps identify the types of mistakes a classifier makes."
+  },
+  {
+    "id": "7-16",
+    "category": "Machine Learning (ML)",
+    "number": 16,
+    "question": "What is Mean Squared Error (MSE)?",
+    "options": [
+      "The average of squared differences between actual and predicted values.",
+      "The percentage of correct classification predictions.",
+      "The number of clusters created.",
+      "The number of features removed."
+    ],
+    "answer": 0,
+    "explanation": "MSE is a common regression evaluation metric. 𝑛 1 ^ 2 𝑀𝑆𝐸 = 𝑛 ∑ (𝑦𝑖 − 𝑦𝑖) 𝑖=1 Squaring errors penalizes larger mistakes more heavily."
+  },
+  {
+    "id": "7-17",
+    "category": "Machine Learning (ML)",
+    "number": 17,
+    "question": "A fraud detection model has 99% accuracy, but fraud is extremely rare. Why might this model still be poor?",
+    "options": [
+      "Accuracy may be misleading because the model could predict every transaction as legitimate.",
+      "High accuracy always means a perfect model.",
+      "Fraud detection does not require evaluation metrics.",
+      "The model must be a regression model."
+    ],
+    "answer": 0,
+    "explanation": "When classes are highly imbalanced, a model can achieve high accuracy while failing to detect the minority class. Precision, recall, F1-score, and precision-recall curves can provide more useful insights."
+  },
+  {
+    "id": "7-18",
+    "category": "Machine Learning (ML)",
+    "number": 18,
+    "question": "What is a false positive?",
+    "options": [
+      "The model predicts a positive class when the actual class is negative.",
+      "The model predicts a negative class when the actual class is positive.",
+      "The model correctly predicts a positive class.",
+      "The model correctly predicts a negative class."
+    ],
+    "answer": 0,
+    "explanation": "A false positive is an incorrect positive prediction. For example, a legitimate bank transaction incorrectly flagged as fraudulent is a false positive."
+  },
+  {
+    "id": "7-19",
+    "category": "Machine Learning (ML)",
+    "number": 19,
+    "question": "What is a false negative?",
+    "options": [
+      "The model predicts a negative class when the actual class is positive.",
+      "The model predicts a positive class when the actual class is negative.",
+      "The model correctly predicts a negative class.",
+      "The model correctly predicts a positive class."
+    ],
+    "answer": 0,
+    "explanation": "A false negative occurs when the model misses an actual positive case. For example, a fraudulent transaction classified as legitimate is a false negative."
+  },
+  {
+    "id": "7-20",
+    "category": "Machine Learning (ML)",
+    "number": 20,
+    "question": "What does ROC-AUC measure?",
+    "options": [
+      "How well a classifier distinguishes between classes across different classification thresholds.",
+      "The number of training examples.",
+      "The time required to deploy a model.",
+      "The size of a neural network."
+    ],
+    "answer": 0,
+    "explanation": "The ROC curve plots the true positive rate against the false positive rate at different thresholds. AUC summarizes the area under this curve. A higher AUC generally indicates better ranking discrimination, although precision-recall analysis may be more informative with highly imbalanced data."
+  },
+  {
+    "id": "7-21",
+    "category": "Machine Learning (ML)",
+    "number": 21,
+    "question": "What is gradient descent used for in machine learning?",
+    "options": [
+      "An optimization algorithm that updates model parameters to minimize a loss function.",
+      "A technique for grouping unlabeled data into clusters.",
+      "A method for converting text into embeddings.",
+      "A process for splitting a dataset into training and test sets."
+    ],
+    "answer": 0,
+    "explanation": "Gradient descent is an optimization algorithm. It calculates how the loss changes with respect to model parameters and updates those parameters in the direction that reduces the loss. The learning rate controls the size of each update."
+  },
+  {
+    "id": "7-22",
+    "category": "Machine Learning (ML)",
+    "number": 22,
+    "question": "What is the purpose of a loss function during model training?",
+    "options": [
+      "To measure the difference between a model’s predictions and the actual target values.",
+      "To count how many files are stored in the training dataset.",
+      "To determine how many users can access a deployed model.",
+      "To convert categorical variables into numerical values."
+    ],
+    "answer": 0,
+    "explanation": "A loss function quantifies prediction error by comparing model outputs with the correct targets. Training algorithms use this value to guide parameter updates and improve the model."
+  },
+  {
+    "id": "7-23",
+    "category": "Machine Learning (ML)",
+    "number": 23,
+    "question": "What is regularization in machine learning?",
+    "options": [
+      "A technique that discourages excessive model complexity to help reduce overfitting.",
+      "A method that guarantees 100% accuracy on training data.",
+      "A process that removes the need for model evaluation.",
+      "A technique used only to increase the number of training examples."
+    ],
+    "answer": 0,
+    "explanation": "Regularization adds a penalty or constraint that discourages overly complex models. L1 and L2 regularization are common examples; dropout is also used to reduce overfitting in neural networks."
+  },
+  {
+    "id": "7-24",
+    "category": "Machine Learning (ML)",
+    "number": 24,
+    "question": "What is the primary purpose of Principal Component Analysis (PCA)?",
+    "options": [
+      "To reduce the number of features while preserving as much data variance as possible.",
+      "To generate labels for an unsupervised dataset.",
+      "To increase the number of rows in a dataset.",
+      "To calculate the accuracy of a classification model."
+    ],
+    "answer": 0,
+    "explanation": "PCA is a dimensionality-reduction technique. It transforms the original features into a smaller set of principal components that capture as much of the data variance as possible."
+  },
+  {
+    "id": "7-25",
+    "category": "Machine Learning (ML)",
+    "number": 25,
+    "question": "Why are activation functions used in neural networks?",
+    "options": [
+      "To introduce non-linearity so the network can learn complex relationships.",
+      "To store the training dataset inside each neuron.",
+      "To guarantee that every prediction is correct.",
+      "To split data into training, validation, and test sets."
+    ],
+    "answer": 0,
+    "explanation": "Activation functions introduce non-linearity into neural networks. Without them, stacking multiple layers would still behave like a linear transformation. Common activation functions include ReLU, sigmoid, and tanh."
+  },
+  {
+    "id": "7-26",
+    "category": "Machine Learning (ML)",
+    "number": 26,
+    "question": "What is the role of backpropagation when training a neural network?",
+    "options": [
+      "To calculate gradients of the loss with respect to the network parameters.",
+      "To convert a trained model into a CSV file.",
+      "To select random rows for the test dataset.",
+      "To deploy the model behind a REST API."
+    ],
+    "answer": 0,
+    "explanation": "Backpropagation applies the chain rule to calculate how the loss changes with respect to each parameter in the network. An optimizer then uses these gradients to update the weights and biases."
+  },
+  {
+    "id": "7-27",
+    "category": "Machine Learning (ML)",
+    "number": 27,
+    "question": "A retail company wants to group customers by purchasing behavior without predefined labels. Which approach is most suitable?",
+    "options": [
+      "Linear Regression.",
+      "K-Means Clustering.",
+      "Logistic Regression.",
+      "A supervised decision tree classifier."
+    ],
+    "answer": 1,
+    "explanation": "K-Means is an unsupervised clustering algorithm. It groups observations into K clusters based on similarity, making it a common choice for customer segmentation when no target labels are available."
+  },
+  {
+    "id": "7-28",
+    "category": "Machine Learning (ML)",
+    "number": 28,
+    "question": "A company wants to predict whether a customer will leave or remain with its service. What type of ML problem is this?",
+    "options": [
+      "Regression, because the model must predict a continuous number.",
+      "Binary classification, because the outcome has two possible classes: churn or no churn.",
+      "Unsupervised clustering, because no target is being predicted.",
+      "Dimensionality reduction, because customer records have many columns."
+    ],
+    "answer": 1,
+    "explanation": "Customer churn prediction is commonly a binary classification problem. The target can be represented as two classes, such as churn = yes and churn = no. A model estimates which class is more likely."
+  },
+  {
+    "id": "7-29",
+    "category": "Machine Learning (ML)",
+    "number": 29,
+    "question": "A model achieves very high performance on its training data but performs poorly on unseen test data. What is the most likely problem?",
+    "options": [
+      "Overfitting.",
+      "Under-utilization of the database.",
+      "API rate limiting.",
+      "Data serialization."
+    ],
+    "answer": 0,
+    "explanation": "Overfitting occurs when a model learns training-specific details, including noise, instead of general patterns. It performs well on training data but fails to generalize to unseen examples. Regularization, cross-validation, and early stopping can help."
+  },
+  {
+    "id": "7-30",
+    "category": "Machine Learning (ML)",
+    "number": 30,
+    "question": "For a fraud detection model, missing an actual fraudulent transaction can be very costly. Which evaluation metric should receive particular attention?",
+    "options": [
+      "Recall, because it measures the proportion of actual fraud cases the model successfully identifies.",
+      "Accuracy alone, because it always reflects minority-class performance.",
+      "Mean Squared Error, because fraud detection is a regression task.",
+      "Training time, because it measures how many fraud cases were detected."
+    ],
+    "answer": 0,
+    "explanation": "Recall is especially important when false negatives are costly. It measures the proportion of actual positive cases that the model identifies. Precision should also be monitored because increasing recall can sometimes increase false positives."
+  }
+]
